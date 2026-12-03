@@ -1,0 +1,2 @@
+# Preserve the approved static export exactly, including original line endings.
+/site-export/** -text

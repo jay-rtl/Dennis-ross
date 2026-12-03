@@ -1,0 +1,734 @@
+{
+    "sourceArchive":  "public_html (4).zip",
+    "archiveSha256":  "4cd4f70fc9c6ea5504119c9e9be7c9bca29a1eb5cf332eaa9a12b958d276a1a7",
+    "sourceBaseline":  "7f77c35",
+    "kind":  "owner-approved compiled static export; editable source not included",
+    "fileCount":  145,
+    "files":  [
+                  {
+                      "path":  "news/index.html",
+                      "bytes":  39042,
+                      "sha256":  "24bfd317f212b93dec34a13d761669084fe5e072a529f7cb7846b3e1ff7cfadf"
+                  },
+                  {
+                      "path":  "news/__next._tree.txt",
+                      "bytes":  211,
+                      "sha256":  "15d42e46912d4e704fc4c0aba5f544af463d3dd10debe2b0e6a623f19b577630"
+                  },
+                  {
+                      "path":  "news/__next._full.txt",
+                      "bytes":  22062,
+                      "sha256":  "277ad1246f2b8091f6ca4fbea40d915065eb59824b4692d46113c5d2d5756f18"
+                  },
+                  {
+                      "path":  "news/index.txt",
+                      "bytes":  22062,
+                      "sha256":  "277ad1246f2b8091f6ca4fbea40d915065eb59824b4692d46113c5d2d5756f18"
+                  },
+                  {
+                      "path":  "news/__next.news.__PAGE__.txt",
+                      "bytes":  12432,
+                      "sha256":  "3e06ccf503cc0f2959bcd97f1334ec64b100e8c9cd6a8eca994b63f9a5dd9cbe"
+                  },
+                  {
+                      "path":  "news/__next._index.txt",
+                      "bytes":  9163,
+                      "sha256":  "fe017e3db2d3eecd72686f3ab9bdbc89e41b429d49499af49e1beb692a6b44c0"
+                  },
+                  {
+                      "path":  "news/the-history-of-dialysis/index.html",
+                      "bytes":  65266,
+                      "sha256":  "75d0690100dc49c8bb13e38c92d7592492e6c69a908579edb5af9b954b789e7b"
+                  },
+                  {
+                      "path":  "news/the-history-of-dialysis/__next._tree.txt",
+                      "bytes":  320,
+                      "sha256":  "51ca5a4a94ac89de1eaaf349bcf417837a1a625853af403bc45962829b15c89a"
+                  },
+                  {
+                      "path":  "news/the-history-of-dialysis/__next._full.txt",
+                      "bytes":  31994,
+                      "sha256":  "5901c62484abd1c80ce0868837ca3614cb0018afeb6154c6d8899102650a8e2a"
+                  },
+                  {
+                      "path":  "news/the-history-of-dialysis/index.txt",
+                      "bytes":  31994,
+                      "sha256":  "5901c62484abd1c80ce0868837ca3614cb0018afeb6154c6d8899102650a8e2a"
+                  },
+                  {
+                      "path":  "news/the-history-of-dialysis/__next.news.$d$slug.__PAGE__.txt",
+                      "bytes":  22189,
+                      "sha256":  "bcf650775f9d9b0777da93be93aa09cc8cb95aaf127c437160a4600d50ed1b33"
+                  },
+                  {
+                      "path":  "news/the-history-of-dialysis/__next._index.txt",
+                      "bytes":  9167,
+                      "sha256":  "8dc2886621b1bfa4271e17430871db1ac99b39092fcbacc53cbb801951cad867"
+                  },
+                  {
+                      "path":  "index.html",
+                      "bytes":  77560,
+                      "sha256":  "efc3741956ea0a21945f9909db8d6705c4f6e19452d62127703d3b98416ca9ad"
+                  },
+                  {
+                      "path":  "sitemap.xml",
+                      "bytes":  914,
+                      "sha256":  "3f19196c96cfcff8b6035ecf024076f90813a7045d3eaf4bb026ecfcf0f7d312"
+                  },
+                  {
+                      "path":  "robots.txt",
+                      "bytes":  80,
+                      "sha256":  "4ab1e32a1b598a4ae730bb870ed771f77024af7e0be18eefec5e492f2aacb931"
+                  },
+                  {
+                      "path":  "terms/index.html",
+                      "bytes":  35824,
+                      "sha256":  "9d7e1ae29835a8be78d9ba707a6068d9373ebc524657cd75243c2ea2041f252e"
+                  },
+                  {
+                      "path":  "terms/__next._tree.txt",
+                      "bytes":  212,
+                      "sha256":  "ce1b4f20dce780e5a3cb01ca6060d6d2f154eb2d1dff034a0219ed0f35a70230"
+                  },
+                  {
+                      "path":  "terms/__next._full.txt",
+                      "bytes":  17150,
+                      "sha256":  "1a701add803b007d8f210c9fdb6f191c74b11d943ea133b7645ca3662e4eadb2"
+                  },
+                  {
+                      "path":  "terms/index.txt",
+                      "bytes":  17150,
+                      "sha256":  "1a701add803b007d8f210c9fdb6f191c74b11d943ea133b7645ca3662e4eadb2"
+                  },
+                  {
+                      "path":  "terms/__next.terms.__PAGE__.txt",
+                      "bytes":  7578,
+                      "sha256":  "e832d545709642b2be215ba19249161452318d00f1e185a200ccf696e51449a5"
+                  },
+                  {
+                      "path":  "terms/__next._index.txt",
+                      "bytes":  9114,
+                      "sha256":  "3e5d08712569a2ce34d443d34a9d965ec156d04a622074d834d08750cf7da95b"
+                  },
+                  {
+                      "path":  "reviews/index.html",
+                      "bytes":  111269,
+                      "sha256":  "8f2da5adf1fc6334b0422a144939fae8cf3b63c5cef3f757e1fda034d5abab52"
+                  },
+                  {
+                      "path":  "reviews/__next._tree.txt",
+                      "bytes":  268,
+                      "sha256":  "14be535968c3ede6f9af3b7a2a90e6bf8fa5a5a5f1b42142bbc0582ea1b15c86"
+                  },
+                  {
+                      "path":  "reviews/__next._full.txt",
+                      "bytes":  56382,
+                      "sha256":  "c52d26512fdf590d456a3f4390703fe9e1fa2d721bdcac01bfd34e7d4a172b07"
+                  },
+                  {
+                      "path":  "reviews/index.txt",
+                      "bytes":  56382,
+                      "sha256":  "c52d26512fdf590d456a3f4390703fe9e1fa2d721bdcac01bfd34e7d4a172b07"
+                  },
+                  {
+                      "path":  "reviews/__next.reviews.__PAGE__.txt",
+                      "bytes":  46352,
+                      "sha256":  "4f85501e0acf33a57fa5f5f461d42298ac51ca8f82c9963781acefe71b09c395"
+                  },
+                  {
+                      "path":  "reviews/__next._index.txt",
+                      "bytes":  9114,
+                      "sha256":  "3e5d08712569a2ce34d443d34a9d965ec156d04a622074d834d08750cf7da95b"
+                  },
+                  {
+                      "path":  "about/index.html",
+                      "bytes":  46153,
+                      "sha256":  "be240823e0f30a4d7fa85c1dfbe1ffae5b084732cba7a3e1f7d5779641af7c2d"
+                  },
+                  {
+                      "path":  "about/__next.about.__PAGE__.txt",
+                      "bytes":  12775,
+                      "sha256":  "672a2a8d91788277367f248ef9c094f8d5b95e9edaeac8dec2fe9b2596139a78"
+                  },
+                  {
+                      "path":  "about/__next._tree.txt",
+                      "bytes":  212,
+                      "sha256":  "eed13515813f1c58440ce531779ca37cd059ecda06facd19689a0a3b776c805d"
+                  },
+                  {
+                      "path":  "about/__next._full.txt",
+                      "bytes":  22440,
+                      "sha256":  "985e40dba3175f58f27e96bd50fdd80410b3f0ba50fa25b612f5c7aad42e33b2"
+                  },
+                  {
+                      "path":  "about/index.txt",
+                      "bytes":  22440,
+                      "sha256":  "985e40dba3175f58f27e96bd50fdd80410b3f0ba50fa25b612f5c7aad42e33b2"
+                  },
+                  {
+                      "path":  "about/__next._index.txt",
+                      "bytes":  9114,
+                      "sha256":  "3e5d08712569a2ce34d443d34a9d965ec156d04a622074d834d08750cf7da95b"
+                  },
+                  {
+                      "path":  ".nojekyll",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "sample/the-lethal-elixir/index.html",
+                      "bytes":  6020,
+                      "sha256":  "eb977cf1da594824cbea50ba7bc33579c804eaff4ab16705be6caf5894d11599"
+                  },
+                  {
+                      "path":  "sample/the-lethal-elixir/the-lethal-elixir-sample.pdf",
+                      "bytes":  245822,
+                      "sha256":  "46ccf79a63546919cc3cf1499c9a0bb23113ff7ec7f6a7853291dc76bfddb478"
+                  },
+                  {
+                      "path":  "admin/index.html",
+                      "bytes":  29499,
+                      "sha256":  "4cfdfc8a8171a058bda9cb49810c1c9790c5bb4803b4a49fc02322ddd3d72394"
+                  },
+                  {
+                      "path":  "admin/__next.admin.__PAGE__.txt",
+                      "bytes":  4222,
+                      "sha256":  "f8b5c2e7cbd1fd3e758c871ff9fdd0c172dc5830e2d5c1d035f27c392a1374c1"
+                  },
+                  {
+                      "path":  "admin/__next._tree.txt",
+                      "bytes":  212,
+                      "sha256":  "9859c8717e66cfedd45b03fa417550536034f33094b02aa784bde88aa60c1fdd"
+                  },
+                  {
+                      "path":  "admin/__next._full.txt",
+                      "bytes":  13898,
+                      "sha256":  "c048222a2988d2eca98ec4f2a9891f21fc8d44fe75ee785bed88f4227eae3205"
+                  },
+                  {
+                      "path":  "admin/index.txt",
+                      "bytes":  13898,
+                      "sha256":  "c048222a2988d2eca98ec4f2a9891f21fc8d44fe75ee785bed88f4227eae3205"
+                  },
+                  {
+                      "path":  "admin/__next._index.txt",
+                      "bytes":  9163,
+                      "sha256":  "feda2cd3595218553f8926740ad6a0d4aad91cd29c4404108536722837b8dfe8"
+                  },
+                  {
+                      "path":  "__next._tree.txt",
+                      "bytes":  164,
+                      "sha256":  "659e66378d56a85c1bf82cfaa30396163299cc65bbfbe2b8c647b216ccc9f850"
+                  },
+                  {
+                      "path":  "__next._full.txt",
+                      "bytes":  38986,
+                      "sha256":  "d03eb6977afd933ff40b2351d9b2144f948db35508d5534a52ab21cee34c7e71"
+                  },
+                  {
+                      "path":  "accessibility/index.html",
+                      "bytes":  33649,
+                      "sha256":  "d8584f254ba1e1d9965fad9c9411436b2cce52e605b44c4c361199e495798f53"
+                  },
+                  {
+                      "path":  "accessibility/__next.accessibility.__PAGE__.txt",
+                      "bytes":  6457,
+                      "sha256":  "836a5ad3888452495e9915f66069dc5349ed494bfe6101214dff392102f3b5e7"
+                  },
+                  {
+                      "path":  "accessibility/__next._tree.txt",
+                      "bytes":  220,
+                      "sha256":  "822c672e1d28de4394b316fce1eed08b8b33c106552936339e2fb4fba8aba3cd"
+                  },
+                  {
+                      "path":  "accessibility/__next._full.txt",
+                      "bytes":  16038,
+                      "sha256":  "2602e323af0a27b894f230e5c9d276404883b5d8ea8ca57d028f313824879a13"
+                  },
+                  {
+                      "path":  "accessibility/index.txt",
+                      "bytes":  16038,
+                      "sha256":  "2602e323af0a27b894f230e5c9d276404883b5d8ea8ca57d028f313824879a13"
+                  },
+                  {
+                      "path":  "accessibility/__next._index.txt",
+                      "bytes":  9114,
+                      "sha256":  "3e5d08712569a2ce34d443d34a9d965ec156d04a622074d834d08750cf7da95b"
+                  },
+                  {
+                      "path":  "_next/static/chunks/0cz1d0mv5g_q7.js",
+                      "bytes":  112594,
+                      "sha256":  "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+                  },
+                  {
+                      "path":  "_next/static/chunks/3ksjdz-gpkpnh.js",
+                      "bytes":  20163,
+                      "sha256":  "1c2724876ee52400aee3de7a6de92a1924957ccc045c86f1e8d702cf2db7c63f"
+                  },
+                  {
+                      "path":  "_next/static/chunks/3c8c7v_1kg2xr.js",
+                      "bytes":  228651,
+                      "sha256":  "31c46f3266517569c56f503125e0bbb885f6040ab33dc730d9098f667442fe78"
+                  },
+                  {
+                      "path":  "_next/static/chunks/2xt7jus28rwv4.js",
+                      "bytes":  121033,
+                      "sha256":  "7505c1b4cd7e575daa8ae1523ad7c81c6962501afe1dbb58ed090bdcad56db3d"
+                  },
+                  {
+                      "path":  "_next/static/chunks/3ad453qwyb993.js",
+                      "bytes":  1326,
+                      "sha256":  "88ece1ab014fffded6807b79330a7eef8e7c9f3c72a416eca8859681ebc4039f"
+                  },
+                  {
+                      "path":  "_next/static/chunks/1qvcrsyef2t9h.js",
+                      "bytes":  9229,
+                      "sha256":  "dabda467cacd9d0b2b8ece78e15b532214ee6a8a2fecce25d5e5ceb7a9580252"
+                  },
+                  {
+                      "path":  "_next/static/chunks/3ymump8j09qnw.js",
+                      "bytes":  6102,
+                      "sha256":  "59fbe1ecfd6816633912312b849279135372656d548fa7e92084f4cb7a91dc60"
+                  },
+                  {
+                      "path":  "_next/static/chunks/290zobcolzyun.js",
+                      "bytes":  168891,
+                      "sha256":  "c86a034b9eead6170b3166907720fcef9a57f65699fddc2382299e3d0a885ce2"
+                  },
+                  {
+                      "path":  "_next/static/chunks/44ig_p6s3878q.css",
+                      "bytes":  60424,
+                      "sha256":  "b26cb7f52a9258f079092ed6f0c7d02d4bc2551c57984b3b321e2d0f507e429d"
+                  },
+                  {
+                      "path":  "_next/static/chunks/10ifw-5fuop8f.css",
+                      "bytes":  10118,
+                      "sha256":  "b938f71b914d687df3bb6ceadeb721e601f957a558ffa5d58b45792cc95c8a0b"
+                  },
+                  {
+                      "path":  "_next/static/chunks/0n_sehp579964.js",
+                      "bytes":  10248,
+                      "sha256":  "90ea03a214e2611bb44f8139fee0f000a545317469e6c1f7b867193094f8f8c0"
+                  },
+                  {
+                      "path":  "_next/static/chunks/1kexj4s7oxhs2.js",
+                      "bytes":  6530,
+                      "sha256":  "a4f6edb820f191c217eb5489f058b0cdc7b7872fbeaf09020475041d3ddcb447"
+                  },
+                  {
+                      "path":  "_next/static/chunks/2pud-imf0j_qb.js",
+                      "bytes":  23397,
+                      "sha256":  "b5f799ef04db30e1144f1cfb6117207b3e212a603c5906e14237bae5d7856eef"
+                  },
+                  {
+                      "path":  "_next/static/chunks/0umf92h1sb77c.js",
+                      "bytes":  13822,
+                      "sha256":  "c410d0f2543e080768fc14f73b2bd1fdf103e26956e9730390b5e41c4fb5ff8b"
+                  },
+                  {
+                      "path":  "_next/static/chunks/0m9hej8l2mqx3.js",
+                      "bytes":  1189,
+                      "sha256":  "115fd0d1f5acc791a456cefe8a33692a1e688dd0f3baf2de1af35c4b47f72681"
+                  },
+                  {
+                      "path":  "_next/static/chunks/2k17njnytiwx8.js",
+                      "bytes":  1576,
+                      "sha256":  "a4ee1144f89604c1040793977c78bc1f7e3cdae3f1d8589e06b6e419f134e350"
+                  },
+                  {
+                      "path":  "_next/static/chunks/3er43-elltlql.css",
+                      "bytes":  6686,
+                      "sha256":  "0d472bad4247f8ca5c6665c53dd69644688913539b4e5b0fb41fbcb0bb389f10"
+                  },
+                  {
+                      "path":  "_next/static/chunks/2r4s4h5xul1n-.js",
+                      "bytes":  28739,
+                      "sha256":  "e1d4feb378b6ba6cfc1f31809ecdc03b14b8e0759bbe0065de29fb6646b277a2"
+                  },
+                  {
+                      "path":  "_next/static/chunks/12-0s2t5ysd0o.js",
+                      "bytes":  1746,
+                      "sha256":  "5b3f26ed03b6d799669577c9267d9db8c4e311254dbb5d0f2a39ca2fa383a8f4"
+                  },
+                  {
+                      "path":  "_next/static/chunks/turbopack-3-ry682tkyiqk.js",
+                      "bytes":  10030,
+                      "sha256":  "8bbb58cbfd4633c1d828c6bc37bc32abc768a149c01b1dfc4f5131fd81274551"
+                  },
+                  {
+                      "path":  "_next/static/chunks/3w5k95eugya36.js",
+                      "bytes":  592,
+                      "sha256":  "7b9b2ca416302560b6879919816f54cce8c1591f1f71f077efe9f1cfa2000d8d"
+                  },
+                  {
+                      "path":  "_next/static/yBn5bKin3aEq-pfnNONv_/_ssgManifest.js",
+                      "bytes":  130,
+                      "sha256":  "e680a9ea6b25855cfbc195f2ea3508dc23881bac9a62faa59b4df14a86320765"
+                  },
+                  {
+                      "path":  "_next/static/yBn5bKin3aEq-pfnNONv_/_clientMiddlewareManifest.js",
+                      "bytes":  96,
+                      "sha256":  "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
+                  },
+                  {
+                      "path":  "_next/static/yBn5bKin3aEq-pfnNONv_/_buildManifest.js",
+                      "bytes":  219,
+                      "sha256":  "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
+                  },
+                  {
+                      "path":  "index.txt",
+                      "bytes":  38986,
+                      "sha256":  "d03eb6977afd933ff40b2351d9b2144f948db35508d5534a52ab21cee34c7e71"
+                  },
+                  {
+                      "path":  "privacy/__next.privacy.__PAGE__.txt",
+                      "bytes":  9917,
+                      "sha256":  "45574792646cde2b80fe9e530286ac39e8bee937b7b5b91b2c2d6e894769b0b9"
+                  },
+                  {
+                      "path":  "privacy/index.html",
+                      "bytes":  40690,
+                      "sha256":  "e343512ab3b03380a735e6ed61f513d946fe76e889f53106a24ffa664e11f934"
+                  },
+                  {
+                      "path":  "privacy/__next._tree.txt",
+                      "bytes":  214,
+                      "sha256":  "6695eeb13ea7322e83c4e806363e537e6dc211f39f66d2d596715575208aca7e"
+                  },
+                  {
+                      "path":  "privacy/__next._full.txt",
+                      "bytes":  19540,
+                      "sha256":  "1489171aae50ada4b55b3c934c5cd1555293946dd11bbd83d50c65fbb87d9e57"
+                  },
+                  {
+                      "path":  "privacy/index.txt",
+                      "bytes":  19540,
+                      "sha256":  "1489171aae50ada4b55b3c934c5cd1555293946dd11bbd83d50c65fbb87d9e57"
+                  },
+                  {
+                      "path":  "privacy/__next._index.txt",
+                      "bytes":  9163,
+                      "sha256":  "e83fb7115c3eee82c823003a3b82f8aee3916ada05608addb52e0946c9cd328f"
+                  },
+                  {
+                      "path":  "contact/index.html",
+                      "bytes":  34002,
+                      "sha256":  "1ec10aaf50930fadc4b1c53e6f204e86647a95e0b071f512d708ac5e7d4ef978"
+                  },
+                  {
+                      "path":  "contact/__next._tree.txt",
+                      "bytes":  214,
+                      "sha256":  "0ecff1ebca574bd9567b6f61a14a44280aded008b8fa7f31e3213e8727cc756d"
+                  },
+                  {
+                      "path":  "contact/__next._full.txt",
+                      "bytes":  16255,
+                      "sha256":  "1c4a5643976184c4deb1b0a04d04ea0f42dd58b159b3c755c7140aa8fbe5d5a0"
+                  },
+                  {
+                      "path":  "contact/index.txt",
+                      "bytes":  16255,
+                      "sha256":  "1c4a5643976184c4deb1b0a04d04ea0f42dd58b159b3c755c7140aa8fbe5d5a0"
+                  },
+                  {
+                      "path":  "contact/__next.contact.__PAGE__.txt",
+                      "bytes":  6520,
+                      "sha256":  "b65e66be9d0e0ded7ab2f61818f948b779fd6b08001729a1c1058a3c4982738a"
+                  },
+                  {
+                      "path":  "contact/__next._index.txt",
+                      "bytes":  9163,
+                      "sha256":  "48cd065800db2ad4270dc90389bcd903c4bcfaedf12335901585b7781abe1684"
+                  },
+                  {
+                      "path":  "cart/index.html",
+                      "bytes":  30650,
+                      "sha256":  "17ca53d3887cdd63ce5cf3520a085d081e4e9cfe0bff11b6e86dfd9a23891a26"
+                  },
+                  {
+                      "path":  "cart/__next.cart.__PAGE__.txt",
+                      "bytes":  5057,
+                      "sha256":  "ac0f73bd0ee4108d78e5225a7236ca6ef70644fc2227a473be4eadf1832da8b8"
+                  },
+                  {
+                      "path":  "cart/__next._tree.txt",
+                      "bytes":  211,
+                      "sha256":  "413493808ac41d47ee90c881e49579509e65e666b1bdd4aea969767610dffc15"
+                  },
+                  {
+                      "path":  "cart/__next._full.txt",
+                      "bytes":  14662,
+                      "sha256":  "61959a96007a29c4e60e0b24c35a10de241869b5e0945818d0525d0fd4c49ab4"
+                  },
+                  {
+                      "path":  "cart/index.txt",
+                      "bytes":  14662,
+                      "sha256":  "61959a96007a29c4e60e0b24c35a10de241869b5e0945818d0525d0fd4c49ab4"
+                  },
+                  {
+                      "path":  "cart/__next._index.txt",
+                      "bytes":  9114,
+                      "sha256":  "3e5d08712569a2ce34d443d34a9d965ec156d04a622074d834d08750cf7da95b"
+                  },
+                  {
+                      "path":  "_not-found/index.html",
+                      "bytes":  26808,
+                      "sha256":  "45685113b26c69b7482a5abfcfbc8cfcac04527e66f5f48bb498d6b181e8a379"
+                  },
+                  {
+                      "path":  "_not-found/__next._tree.txt",
+                      "bytes":  218,
+                      "sha256":  "cb5378a3fcf49d1717265b346f9382d424bc4c4ed24cd0f6569bcf5e7d976fcb"
+                  },
+                  {
+                      "path":  "_not-found/__next._full.txt",
+                      "bytes":  12495,
+                      "sha256":  "8096950a1a6e5caff520b6cd15bbeff616b59bee3ea35a84ce4d18d6d6fce5db"
+                  },
+                  {
+                      "path":  "_not-found/index.txt",
+                      "bytes":  12495,
+                      "sha256":  "8096950a1a6e5caff520b6cd15bbeff616b59bee3ea35a84ce4d18d6d6fce5db"
+                  },
+                  {
+                      "path":  "_not-found/__next._not-found.__PAGE__.txt",
+                      "bytes":  2898,
+                      "sha256":  "cca383d85e0aa117c6e3f048c13b31f6726a99d44fc6963595f2d063dfbe29aa"
+                  },
+                  {
+                      "path":  "_not-found/__next._index.txt",
+                      "bytes":  9114,
+                      "sha256":  "3e5d08712569a2ce34d443d34a9d965ec156d04a622074d834d08750cf7da95b"
+                  },
+                  {
+                      "path":  "__next.__PAGE__.txt",
+                      "bytes":  29067,
+                      "sha256":  "3020256e29883fa6503a548b02d452c864096a12797d2bd717561501d702617b"
+                  },
+                  {
+                      "path":  "404.html",
+                      "bytes":  26808,
+                      "sha256":  "45685113b26c69b7482a5abfcfbc8cfcac04527e66f5f48bb498d6b181e8a379"
+                  },
+                  {
+                      "path":  "books/index.html",
+                      "bytes":  32518,
+                      "sha256":  "bcde218fd16243ef9de0541277011a1194583f76aae02fd061fc88b0c19ed9c8"
+                  },
+                  {
+                      "path":  "books/__next.books.__PAGE__.txt",
+                      "bytes":  5835,
+                      "sha256":  "7ae724d3bdb3eaa08f79994e6e3d310ced6b6b42cb6e0864812d9282d3bbea3c"
+                  },
+                  {
+                      "path":  "books/__next._tree.txt",
+                      "bytes":  212,
+                      "sha256":  "aa745dfcd04cc2ac5143072a82d7db82f37be7ed9dcb0f1dc331be0ecf92516a"
+                  },
+                  {
+                      "path":  "books/__next._full.txt",
+                      "bytes":  15427,
+                      "sha256":  "cfbed5d91d27a74c8062aa9ebab2e9bd2dad1217e3e999efd8527b59641e9629"
+                  },
+                  {
+                      "path":  "books/index.txt",
+                      "bytes":  15427,
+                      "sha256":  "cfbed5d91d27a74c8062aa9ebab2e9bd2dad1217e3e999efd8527b59641e9629"
+                  },
+                  {
+                      "path":  "books/__next._index.txt",
+                      "bytes":  9114,
+                      "sha256":  "3e5d08712569a2ce34d443d34a9d965ec156d04a622074d834d08750cf7da95b"
+                  },
+                  {
+                      "path":  "books/the-lethal-elixir/index.html",
+                      "bytes":  46121,
+                      "sha256":  "f987ec8b7ac53f59f716d4f6e4966f7410efa52370b9db44c96560c3eb03239b"
+                  },
+                  {
+                      "path":  "books/the-lethal-elixir/__next._tree.txt",
+                      "bytes":  369,
+                      "sha256":  "38b1cf3ae6c7cf315c43e0c36076fca7dfea8de90412c22d7bb75bf59a957ff9"
+                  },
+                  {
+                      "path":  "books/the-lethal-elixir/__next._full.txt",
+                      "bytes":  17994,
+                      "sha256":  "64a35d0a8f4a930f7a4acf9cddf4c6f944d877fb8f069e7b8e34b116dc75426f"
+                  },
+                  {
+                      "path":  "books/the-lethal-elixir/index.txt",
+                      "bytes":  17994,
+                      "sha256":  "64a35d0a8f4a930f7a4acf9cddf4c6f944d877fb8f069e7b8e34b116dc75426f"
+                  },
+                  {
+                      "path":  "books/the-lethal-elixir/__next._index.txt",
+                      "bytes":  9167,
+                      "sha256":  "e569690844b3503719b72474aa71a2bf9134bf4ed687353f5709ff9e1d8f3b9d"
+                  },
+                  {
+                      "path":  "books/the-lethal-elixir/__next.books.$d$slug.__PAGE__.txt",
+                      "bytes":  8156,
+                      "sha256":  "1e34754c1c122d324bb73db7165acec721965635e480c41067fcb3b493b23f8a"
+                  },
+                  {
+                      "path":  "__next._index.txt",
+                      "bytes":  9163,
+                      "sha256":  "85b7165ed7231121ffa5587f1643a9ed6aeb67d01004255bf2948148594cdfe5"
+                  },
+                  {
+                      "path":  "fonts/cormorant.woff2",
+                      "bytes":  37640,
+                      "sha256":  "d80df8ff5aecd299a61549f9e29ab1ed0b9b05f4ea71d50fe978e07d5240b235"
+                  },
+                  {
+                      "path":  "fonts/cormorantgaramond-LICENSE.txt",
+                      "bytes":  4387,
+                      "sha256":  "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956"
+                  },
+                  {
+                      "path":  "fonts/inter.woff2",
+                      "bytes":  48256,
+                      "sha256":  "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+                  },
+                  {
+                      "path":  "fonts/cormorant-italic.woff2",
+                      "bytes":  39260,
+                      "sha256":  "6f2f5c3b1abc3d0bb035a927f66a90ca873f94fc31c4966c8d024142c2036e55"
+                  },
+                  {
+                      "path":  "fonts/inter-LICENSE.txt",
+                      "bytes":  4377,
+                      "sha256":  "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+                  },
+                  {
+                      "path":  "media/the-lethal-elixir-cover.webp",
+                      "bytes":  195278,
+                      "sha256":  "c4a101a8759d9c5b9a6e999a8153683ef6d58f933cef3153e4e4a849e2237612"
+                  },
+                  {
+                      "path":  "media/editorial-pages.webp",
+                      "bytes":  57842,
+                      "sha256":  "a6a2dbedae84b8b5fb621e36e8b8ca8d1d7bf6fdd9dab11c6af7057a4aa14668"
+                  },
+                  {
+                      "path":  "media/the-lethal-elixir-trailer.mp4",
+                      "bytes":  95265881,
+                      "sha256":  "c6f69b05c708e9469fa70bd9d4ae0462f7cdcffb70a331a6147b2edbc1595014"
+                  },
+                  {
+                      "path":  "media/the-lethal-elixir-trailer-still.jpg",
+                      "bytes":  55476,
+                      "sha256":  "d3ba77f13dc17cbd4cc8153794e1d11e5a32308334b82fbaacb0bf807c0967c5"
+                  },
+                  {
+                      "path":  "media/dennis-ross-portrait.webp",
+                      "bytes":  216894,
+                      "sha256":  "69b5c24bde012ee2ad4f6cd4d8fd615b18d783767089bdd62f04ef740d39e5fb"
+                  },
+                  {
+                      "path":  "reading-list/index.html",
+                      "bytes":  31088,
+                      "sha256":  "ef8ecbc93193193e764a5e352387ecfd552c490f94cd806f99ae71bce5d2b17b"
+                  },
+                  {
+                      "path":  "reading-list/__next._tree.txt",
+                      "bytes":  219,
+                      "sha256":  "241a8548ce113ccde06ce64a264646dc64c6bf890c1d59ba10c2948c2a3db52d"
+                  },
+                  {
+                      "path":  "reading-list/__next._full.txt",
+                      "bytes":  13672,
+                      "sha256":  "94267a3e0d6bb90482336a053a89ebfd758e4eb33955c5ed19e55c3b529bbe20"
+                  },
+                  {
+                      "path":  "reading-list/index.txt",
+                      "bytes":  13672,
+                      "sha256":  "94267a3e0d6bb90482336a053a89ebfd758e4eb33955c5ed19e55c3b529bbe20"
+                  },
+                  {
+                      "path":  "reading-list/__next.reading-list.__PAGE__.txt",
+                      "bytes":  4033,
+                      "sha256":  "79e7c8441d2cdff0a778b1ee0e3cd4acc2fcd1e5e1e98f18259190183695d674"
+                  },
+                  {
+                      "path":  "reading-list/__next._index.txt",
+                      "bytes":  9163,
+                      "sha256":  "48cd065800db2ad4270dc90389bcd903c4bcfaedf12335901585b7781abe1684"
+                  },
+                  {
+                      "path":  "404/index.html",
+                      "bytes":  26808,
+                      "sha256":  "45685113b26c69b7482a5abfcfbc8cfcac04527e66f5f48bb498d6b181e8a379"
+                  },
+                  {
+                      "path":  "newsletter/confirmed/index.html",
+                      "bytes":  29834,
+                      "sha256":  "ffbdd89d89e7dddd599805cab0136404db3395747344b29b52ff767dc7954f9d"
+                  },
+                  {
+                      "path":  "newsletter/confirmed/__next._tree.txt",
+                      "bytes":  269,
+                      "sha256":  "7d420322d10313e37f9225c5dc3cc356cc241d21914e7d0c24a060a3be7acc51"
+                  },
+                  {
+                      "path":  "newsletter/confirmed/__next._full.txt",
+                      "bytes":  14207,
+                      "sha256":  "f170321749521c6f987892e9b8d00fe594d925f52c4a914f01903bba66d4b60c"
+                  },
+                  {
+                      "path":  "newsletter/confirmed/index.txt",
+                      "bytes":  14207,
+                      "sha256":  "f170321749521c6f987892e9b8d00fe594d925f52c4a914f01903bba66d4b60c"
+                  },
+                  {
+                      "path":  "newsletter/confirmed/__next._index.txt",
+                      "bytes":  9114,
+                      "sha256":  "3e5d08712569a2ce34d443d34a9d965ec156d04a622074d834d08750cf7da95b"
+                  },
+                  {
+                      "path":  "newsletter/confirmed/__next.newsletter.confirmed.__PAGE__.txt",
+                      "bytes":  4399,
+                      "sha256":  "f71d78dcb8875a688cad6cc8e1fceb97d063a545089b9689141e4dfd3d03f569"
+                  },
+                  {
+                      "path":  "brand/icon-512.png",
+                      "bytes":  151341,
+                      "sha256":  "00fc265549c71bc434cd108cd48892009886fb7af9a84ef93591c894fd39cba5"
+                  },
+                  {
+                      "path":  "brand/logo.webp",
+                      "bytes":  33980,
+                      "sha256":  "c2482a5ea38f4d1e99ae56ff708362a47490fced6c052cefe88616fb62cfb89a"
+                  },
+                  {
+                      "path":  "brand/apple-touch-icon.png",
+                      "bytes":  26001,
+                      "sha256":  "55d5064e00f5aecc8a7dfd7a730d53b50cb4deb04b3dfb36124195ec021765cf"
+                  },
+                  {
+                      "path":  "brand/icon-192.png",
+                      "bytes":  29025,
+                      "sha256":  "d3dd7753b7f2e0521e6d1f1f918794ca6442b953315612275aefc873460a4db3"
+                  },
+                  {
+                      "path":  "brand/social.jpg",
+                      "bytes":  63477,
+                      "sha256":  "f52826e29d7f770628a7cd4de77d4845a69bb16641fa591b596e197178e64ee5"
+                  },
+                  {
+                      "path":  "brand/original-logo.jpg",
+                      "bytes":  552506,
+                      "sha256":  "d462e3afab17cf6cfe7ee8751a497e10d746691da9ce36dab46c7e4aad346098"
+                  },
+                  {
+                      "path":  "brand/favicon.png",
+                      "bytes":  1867,
+                      "sha256":  "75afec34b5bb4fd5f474d4e577b632df6086c8789f3c3e426430d49af24c1f99"
+                  },
+                  {
+                      "path":  "manifest.webmanifest",
+                      "bytes":  347,
+                      "sha256":  "2d46a2fa41b650b79b7bfaea0522b89b39e2e4716b0f52874720248c4e56afcb"
+                  }
+              ]
+}

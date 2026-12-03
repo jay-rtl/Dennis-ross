@@ -1,5 +1,11 @@
 # Dennis Ross Books
 
+The owner's updated website from `public_html (4).zip` is preserved exactly in
+[`site-export/`](site-export/) on `website-update-from-zip`. See the
+[version and validation notes](docs/static-export-version.txt) before running or
+publishing it. The Next.js source below is retained and has not been reconciled
+with this compiled snapshot.
+
 A working Next.js App Router author website with TypeScript, locally hosted Inter and Cormorant Garamond fonts, GSAP/ScrollTrigger, responsive editorial styling, and the supplied official logo. No invented publications, prices, credentials, reviews, or social accounts are included in the production content.
 
 ## Run locally

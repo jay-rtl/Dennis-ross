@@ -1,0 +1,74 @@
+Updated website supplied by the owner
+
+The site-export/ directory is the approved updated website imported from
+public_html (4).zip on 2026-12-04. It contains the exact extracted files,
+including compiled Next.js pages, navigation payloads, assets, the trailer,
+and the PDF reader. This is the version reviewed in the local preview.
+
+Archive SHA-256:
+4cd4f70fc9c6ea5504119c9e9be7c9bca29a1eb5cf332eaa9a12b958d276a1a7
+
+This archive contains compiled output, not the editable Next.js source that
+produced it. The existing src/, content/, public/, and build scripts are
+retained and are not represented as synchronized with this static version.
+Serve site-export/ as the website root to preview the imported version.
+npm run dev continues to run the existing Next.js application source.
+The static export uses domain-root URLs and cannot be served unchanged
+under the /Dennis-ross/ project path used by the GitHub Pages workflow.
+
+The update is on website-update-from-zip. No workflow configuration was
+changed. Pushing this branch does not trigger the main-branch publishing
+workflow. Do not merge or publish it without a separate deployment decision.
+Rebuilding the retained Next.js source does not reproduce this snapshot.
+
+Validation evidence
+
+See static-export-manifest.json for the SHA-256 of every imported file and
+static-export-audit.json for browser checks from the exact local ZIP version.
+All 145 extracted files matched the ZIP byte for byte before this import.
+The final import also verifies all file hashes directly against the archive.
+
+Design review: preserved the supplied navy/gold editorial design. Rendered
+home layouts inspected after scroll reveals at 390, 768, and 1440 pixels.
+No design changes were requested or made.
+
+Scoped audit matrix
+
+Functionality - preview flows: PASS. Eleven sitemap pages returned HTTP 200;
+mobile navigation, wishlist persistence, cover overlay/Escape, PDF page turn,
+and actual trailer playback passed. External purchases: NOT TESTED.
+SEO - basic metadata: PASS. Eleven pages have titles, descriptions, H1s, and
+canonical URLs matching the sitemap. Live indexing/schema: NOT TESTED.
+Responsive/Visual: PASS. Homepage reviewed at 390/768/1440 pixels; book,
+reviews, and sample reader checked at 390 pixels. No checked page overflowed.
+Accessibility: FAIL. Axe identified five low-contrast book-page elements.
+Home/contact automated scans had no violations in the scoped checks.
+Skip link focus and overlay Escape checked. Full conformance: NOT TESTED.
+Security/Privacy - broad audit: NOT TESTED. Local server bound to loopback
+and sent noindex headers. Imported files screened for recognizable credential
+patterns and private configuration filenames before staging; this is not a
+full security or legal audit. Provider/privacy compliance: NOT TESTED.
+Performance: NOT TESTED. No Lighthouse/field scores measured. The trailer
+is 95,265,881 bytes and 3840 pixels wide; it warrants a smaller web version.
+Code/Regression - import integrity/runtime: PASS. Archive hashes match;
+no page JavaScript errors in scoped browser checks. Source build: NOT TESTED,
+because source changes were not provided in the ZIP.
+
+Tests run in Windows with Node v24.18.0 and installed headless Google Chrome
+158.0.8127.91 using Playwright and axe-core:
+node .preview/check-public-html-4.cjs
+node .preview/review-public-html-4.cjs
+node .preview/finish-public-html-4.cjs
+PowerShell/.NET ZIP extraction and SHA-256 verification of every file.
+Navigation-related video ERR_ABORTED requests occurred as pages unloaded;
+separate playback and byte-range checks passed (HTTP 206, 1024 bytes).
+
+Outstanding: book-page contrast, trailer optimization, missing back-cover
+assets, and editable source for this compiled version. The PDF reader uses
+cdnjs for PDF.js. Real devices, other browsers, external checkout, live
+deployment, comprehensive security/privacy, and performance remain untested.
+
+Launch readiness: READY FOR REVIEW. This records the supplied snapshot;
+it does not approve production launch or certify accessibility/security.
+Next action: review the uploaded branch, then decide source reconciliation
+and deployment separately.

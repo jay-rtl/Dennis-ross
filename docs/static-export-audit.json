@@ -1,0 +1,328 @@
+{
+  "environment": "Windows; headless installed Google Chrome; local static ZIP preview",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "title": "Discover the World of Dennis Ross",
+      "h1": 1,
+      "description": "Welcome to the official home of Dennis Ross Books. Discover literary stories, author updates, and your next reading journey.",
+      "canonical": "https://dennisrosspublications.com/",
+      "canonicalMatchesSitemap": true
+    },
+    {
+      "route": "/contact/",
+      "status": 200,
+      "title": "Get in Touch | Dennis Ross Books",
+      "h1": 1,
+      "description": "Contact Dennis Ross Books for reader questions, publishing opportunities, press inquiries, and book order support.",
+      "canonical": "https://dennisrosspublications.com/contact/",
+      "canonicalMatchesSitemap": true
+    },
+    {
+      "route": "/reviews/",
+      "status": 200,
+      "title": "Reader Reviews | The Lethal Elixir | Dennis Ross Books",
+      "h1": 1,
+      "description": "Discover what readers are saying about the suspense, intrigue, and characters of The Lethal Elixir by Dennis Ross.",
+      "canonical": "https://dennisrosspublications.com/reviews/",
+      "canonicalMatchesSitemap": true
+    },
+    {
+      "route": "/privacy/",
+      "status": 200,
+      "title": "Privacy | Dennis Ross Books",
+      "h1": 1,
+      "description": "How Dennis Ross Books handles inquiries, newsletter subscriptions, shopping, and website storage.",
+      "canonical": "https://dennisrosspublications.com/privacy/",
+      "canonicalMatchesSitemap": true
+    },
+    {
+      "route": "/terms/",
+      "status": 200,
+      "title": "Terms of Use | Dennis Ross Books",
+      "h1": 1,
+      "description": "Website terms for Dennis Ross Books, including content permissions, external retailer purchases, privacy, and contact information.",
+      "canonical": "https://dennisrosspublications.com/terms/",
+      "canonicalMatchesSitemap": true
+    },
+    {
+      "route": "/accessibility/",
+      "status": 200,
+      "title": "Accessibility | Dennis Ross Books",
+      "h1": 1,
+      "description": "Accessibility features, keyboard navigation, reduced motion, and contact information for reporting a barrier on Dennis Ross Books.",
+      "canonical": "https://dennisrosspublications.com/accessibility/",
+      "canonicalMatchesSitemap": true
+    },
+    {
+      "route": "/about/",
+      "status": 200,
+      "title": "Meet Dennis Ross | Dennis Ross Books",
+      "h1": 1,
+      "description": "Meet Dr. Dennis Ross, a physician, entrepreneur, arts leader, philanthropist, and author of The Perfect Match and The Lethal Elixir.",
+      "canonical": "https://dennisrosspublications.com/about/",
+      "canonicalMatchesSitemap": true
+    },
+    {
+      "route": "/books/",
+      "status": 200,
+      "title": "The Books | Dennis Ross Books",
+      "h1": 1,
+      "description": "Explore the official Dennis Ross book collection, editions, and purchase options.",
+      "canonical": "https://dennisrosspublications.com/books/",
+      "canonicalMatchesSitemap": true
+    },
+    {
+      "route": "/news/",
+      "status": 200,
+      "title": "The Journal | Dennis Ross Books",
+      "h1": 1,
+      "description": "Book announcements, author notes, writing updates, and publishing news from Dennis Ross.",
+      "canonical": "https://dennisrosspublications.com/news/",
+      "canonicalMatchesSitemap": true
+    },
+    {
+      "route": "/books/the-lethal-elixir/",
+      "status": 200,
+      "title": "The Lethal Elixir | Dennis Ross Books",
+      "h1": 1,
+      "description": "When Alex Williamson, a quiet laboratory employee at Deaconess Hospital, falls ill with a highly contagious and lethal infection, the hospital is thrown in",
+      "canonical": "https://dennisrosspublications.com/books/the-lethal-elixir/",
+      "canonicalMatchesSitemap": true
+    },
+    {
+      "route": "/news/the-history-of-dialysis/",
+      "status": 200,
+      "title": "The History of Dialysis | Dennis Ross Books",
+      "h1": 1,
+      "description": "From early membrane experiments to artificial kidneys, vascular access and peritoneal dialysis: a historical presentation by Dennis Ross adapted for the Journal.",
+      "canonical": "https://dennisrosspublications.com/news/the-history-of-dialysis/",
+      "canonicalMatchesSitemap": true
+    }
+  ],
+  "layouts": [
+    {
+      "route": "/",
+      "width": 390,
+      "viewport": 390,
+      "document": 390,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "viewport": 768,
+      "document": 768,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/books/the-lethal-elixir/",
+      "width": 390,
+      "viewport": 390,
+      "document": 390,
+      "overflow": false
+    },
+    {
+      "route": "/reviews/",
+      "width": 390,
+      "viewport": 390,
+      "document": 390,
+      "overflow": false
+    },
+    {
+      "route": "/sample/the-lethal-elixir/",
+      "width": 390,
+      "viewport": 390,
+      "document": 390,
+      "overflow": false
+    }
+  ],
+  "interactions": [
+    {
+      "name": "Mobile menu opens, navigates to books, and closes",
+      "status": "PASS"
+    },
+    {
+      "name": "Sample reader renders and next-page control works",
+      "status": "PASS"
+    },
+    {
+      "name": "Wishlist saves in browser storage",
+      "status": "PASS"
+    },
+    {
+      "name": "Cover overlay opens and Escape closes it",
+      "status": "PASS"
+    },
+    {
+      "name": "Trailer metadata and playback",
+      "status": "PASS",
+      "details": {
+        "duration": 90.304,
+        "currentTime": 0.532035,
+        "paused": false,
+        "width": 3840
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "route": "/",
+      "violations": []
+    },
+    {
+      "route": "/books/the-lethal-elixir/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".dr-store-gallery > .dr-store-eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.61 (foreground color: #9b7b4c, background color: #f7f5f0, font size: 8.2pt (10.88px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".dr-store-info > .dr-store-eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.61 (foreground color: #9b7b4c, background color: #f7f5f0, font size: 8.2pt (10.88px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".dr-store-author"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.39 (foreground color: #69747c, background color: #f7f5f0, font size: 10.2pt (13.6px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".is-selected > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #606d78, background color: #eeebe5, font size: 8.5pt (11.36px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".dennis-trailer-caption"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #67747e, background color: #f7f5f0, font size: 8.2pt (10.88px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/contact/",
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "failedRequests": [
+    {
+      "url": "http://127.0.0.1:4173/media/the-lethal-elixir-trailer.mp4",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4173/media/the-lethal-elixir-trailer.mp4",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4173/media/the-lethal-elixir-trailer.mp4",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4173/media/the-lethal-elixir-trailer.mp4",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4173/media/the-lethal-elixir-trailer.mp4",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4173/media/the-lethal-elixir-trailer.mp4",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4173/media/the-lethal-elixir-trailer.mp4",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4173/media/the-lethal-elixir-trailer.mp4",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4173/media/the-lethal-elixir-trailer.mp4",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4173/media/the-lethal-elixir-trailer.mp4",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4173/media/the-lethal-elixir-trailer.mp4",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4173/media/the-lethal-elixir-trailer.mp4",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "browser": "158.0.8127.91",
+  "reducedMotion": {
+    "preference": true,
+    "visibleHeading": true
+  },
+  "mediaRange": {
+    "status": 206,
+    "bytes": 1024,
+    "contentRange": "bytes 0-1023/95265881"
+  },
+  "trailerBytes": 95265881,
+  "pdf": {
+    "status": 200,
+    "type": "application/pdf"
+  },
+  "scrollAndKeyboardReview": [
+    {
+      "width": 390,
+      "keyboard": {
+        "element": "BODY",
+        "label": "Welcome to Dennis Ross Books.Skip to contentDENNIS ROSSBOOKS & PUBLICATIONSHomeThe BooksThe AuthorJo",
+        "outline": "none"
+      },
+      "hiddenHeadings": []
+    },
+    {
+      "width": 768,
+      "keyboard": {
+        "element": "BODY",
+        "label": "Welcome to Dennis Ross Books.Skip to contentDENNIS ROSSBOOKS & PUBLICATIONSHomeThe BooksThe AuthorJo",
+        "outline": "none"
+      },
+      "hiddenHeadings": []
+    },
+    {
+      "width": 1440,
+      "keyboard": {
+        "element": "BODY",
+        "label": "Welcome to Dennis Ross Books.Skip to contentDENNIS ROSSBOOKS & PUBLICATIONSHomeThe BooksThe AuthorJo",
+        "outline": "none"
+      },
+      "hiddenHeadings": []
+    }
+  ],
+  "keyboardAfterIntro": {
+    "element": "A",
+    "label": "Skip to content",
+    "outline": "solid"
+  }
+}
