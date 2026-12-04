@@ -15,8 +15,10 @@ import { spawnSync } from 'node:child_process';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const isHostinger = process.argv.includes('--hostinger');
-const stage = path.join(root, '.pages-build', isHostinger ? 'hostinger' : 'app');
-const basePath = isHostinger ? '' : '/Dennis-ross';
+const isPreview = process.argv.includes('--preview');
+if (isHostinger && isPreview) throw new Error('Choose either Hostinger or preview output');
+const stage = path.join(root, '.pages-build', isPreview ? 'preview' : isHostinger ? 'hostinger' : 'app');
+const basePath = isHostinger ? '' : isPreview ? '/Dennis-ross/preview' : '/Dennis-ross';
 const siteUrl = isHostinger ? 'https://dennisrosspublications.com' : `https://jay-rtl.github.io${basePath}`;
 function remove(target) {
   const resolved = path.resolve(target);
@@ -57,6 +59,17 @@ writeFileSync(
   path.join(stage, 'src/lib/integrations.ts'),
   'export const contactEnabled = () => false;\nexport const newsletterEnabled = () => false;\n',
 );
+if (isPreview) {
+  const seoFile = path.join(stage, 'src/lib/seo.tsx');
+  const seoSource = readFileSync(seoFile, 'utf8');
+  if (!seoSource.includes('robots: { index, follow: true }'))
+    throw new Error('Preview robots metadata needs review');
+  writeFileSync(seoFile, seoSource.replace('robots: { index, follow: true }', 'robots: { index: false, follow: false }'));
+  writeFileSync(path.join(stage, 'src/app/robots.ts'), `export default function robots() { return { rules: { userAgent: '*', disallow: '/' } }; }\n`);
+  writeFileSync(path.join(stage, 'src/app/sitemap.ts'), `export default function sitemap() { return []; }\n`);
+  const sampleFile = path.join(stage, 'public/sample/the-lethal-elixir/index.html');
+  writeFileSync(sampleFile, readFileSync(sampleFile, 'utf8').replace('</head>', `<meta name="robots" content="noindex,nofollow"><link rel="icon" href="${basePath}/brand/favicon.png"></head>`));
+}
 
 function transform(directory) {
   for (const entry of readdirSync(directory, { withFileTypes: true })) {

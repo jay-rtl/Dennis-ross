@@ -1,10 +1,19 @@
 # Dennis Ross Books
 
-The owner's updated website from `public_html (4).zip` is preserved exactly in
-[`site-export/`](site-export/) on `website-update-from-zip`. See the
+GitHub Pages review preview: https://jay-rtl.github.io/Dennis-ross/preview/
+
+Build it with `npm run build:pages -- --preview`. This creates a separate,
+non-indexable export in `.pages-build/preview/out`; publishing it under `preview/`
+on `gh-pages` preserves the existing Pages homepage. See
+[preview verification](docs/github-preview-publish.txt).
+
+The owner's updated website from `public_html (4).zip`, with the supplied author
+photographs added, is in [`site-export/`](site-export/) on `website-update-from-zip`.
+See the [photo update](docs/author-photo-update.txt) and the
 [version and validation notes](docs/static-export-version.txt) before running or
-publishing it. The Next.js source below is retained and has not been reconciled
-with this compiled snapshot.
+publishing it. The preview source was checked against the reviewed ZIP across
+all 11 public pages for text, headings, controls, and normalized link destinations;
+the ZIP media and both photo additions are included in the Pages build.
 
 A working Next.js App Router author website with TypeScript, locally hosted Inter and Cormorant Garamond fonts, GSAP/ScrollTrigger, responsive editorial styling, and the supplied official logo. No invented publications, prices, credentials, reviews, or social accounts are included in the production content.
 

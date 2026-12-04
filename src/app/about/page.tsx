@@ -7,6 +7,7 @@ import {
 } from '@/components/editorial';
 import { site, aboutReady } from '@/lib/content';
 import { seo, breadcrumbs, JsonLd } from '@/lib/seo';
+import { AuthorPhotograph } from '@/components/author-photograph';
 export const metadata = seo(
   'Meet Dennis Ross',
   'Meet Dr. Dennis Ross, a physician, entrepreneur, arts leader, philanthropist, and author of The Perfect Match and The Lethal Elixir.',
@@ -31,15 +32,21 @@ export default function About() {
             <em>behind the words.</em>
           </h2>
           {site.biography ? (
-            site.biography.split('\n\n').map((p, i) => (
-              <p key={i}>
-                {p.split(/(\*[^*]+\*)/g).map((part, j) =>
-                  part.startsWith('*') && part.endsWith('*')
-                    ? <em key={j}>{part.slice(1, -1)}</em>
-                    : part
-                )}
-              </p>
-            ))
+            site.biography
+              .split('\n\n')
+              .map((p, i) => (
+                <p key={i}>
+                  {p
+                    .split(/(\*[^*]+\*)/g)
+                    .map((part, j) =>
+                      part.startsWith('*') && part.endsWith('*') ? (
+                        <em key={j}>{part.slice(1, -1)}</em>
+                      ) : (
+                        part
+                      ),
+                    )}
+                </p>
+              ))
           ) : (
             <div className="editorial-placeholder">
               <span className="eyebrow">BIOGRAPHY FORTHCOMING</span>
@@ -64,6 +71,7 @@ export default function About() {
           <ButtonLink href="/contact">Connect with Dennis</ButtonLink>
         </div>
       </section>
+      <AuthorPhotograph />
       <section className="section container">
         <div className="section-top">
           <div>

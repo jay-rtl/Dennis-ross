@@ -1,0 +1,168 @@
+{
+  "base": "http://127.0.0.1:4176/Dennis-ross/preview",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "title": "Discover the World of Dennis Ross",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jay-rtl.github.io/Dennis-ross/preview/"
+    },
+    {
+      "route": "/about/",
+      "status": 200,
+      "title": "Meet Dennis Ross | Dennis Ross Books",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jay-rtl.github.io/Dennis-ross/preview/about/"
+    },
+    {
+      "route": "/books/",
+      "status": 200,
+      "title": "The Books | Dennis Ross Books",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jay-rtl.github.io/Dennis-ross/preview/books/"
+    },
+    {
+      "route": "/books/the-lethal-elixir/",
+      "status": 200,
+      "title": "The Lethal Elixir | Dennis Ross Books",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jay-rtl.github.io/Dennis-ross/preview/books/the-lethal-elixir/"
+    },
+    {
+      "route": "/reviews/",
+      "status": 200,
+      "title": "Reader Reviews | The Lethal Elixir | Dennis Ross Books",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jay-rtl.github.io/Dennis-ross/preview/reviews/"
+    },
+    {
+      "route": "/contact/",
+      "status": 200,
+      "title": "Get in Touch | Dennis Ross Books",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jay-rtl.github.io/Dennis-ross/preview/contact/"
+    },
+    {
+      "route": "/news/",
+      "status": 200,
+      "title": "The Journal | Dennis Ross Books",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jay-rtl.github.io/Dennis-ross/preview/news/"
+    },
+    {
+      "route": "/news/the-history-of-dialysis/",
+      "status": 200,
+      "title": "The History of Dialysis | Dennis Ross Books",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jay-rtl.github.io/Dennis-ross/preview/news/the-history-of-dialysis/"
+    },
+    {
+      "route": "/privacy/",
+      "status": 200,
+      "title": "Privacy | Dennis Ross Books",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jay-rtl.github.io/Dennis-ross/preview/privacy/"
+    },
+    {
+      "route": "/terms/",
+      "status": 200,
+      "title": "Terms of Use | Dennis Ross Books",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jay-rtl.github.io/Dennis-ross/preview/terms/"
+    },
+    {
+      "route": "/accessibility/",
+      "status": 200,
+      "title": "Accessibility | Dennis Ross Books",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jay-rtl.github.io/Dennis-ross/preview/accessibility/"
+    }
+  ],
+  "layouts": [
+    {
+      "route": "/",
+      "width": 390,
+      "documentWidth": 390,
+      "image": {
+        "width": 790,
+        "src": "/Dennis-ross/preview/media/dennis-ross-portrait-light-jacket.webp",
+        "alt": "Dr. Dennis Ross, author and nephrologist"
+      }
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "documentWidth": 390,
+      "image": {
+        "width": 584,
+        "src": "/Dennis-ross/preview/media/dennis-ross-by-the-sea.webp",
+        "alt": "Dennis Ross and a companion standing beside the ocean."
+      }
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "documentWidth": 768,
+      "image": {
+        "width": 790,
+        "src": "/Dennis-ross/preview/media/dennis-ross-portrait-light-jacket.webp",
+        "alt": "Dr. Dennis Ross, author and nephrologist"
+      }
+    },
+    {
+      "route": "/about/",
+      "width": 768,
+      "documentWidth": 768,
+      "image": {
+        "width": 584,
+        "src": "/Dennis-ross/preview/media/dennis-ross-by-the-sea.webp",
+        "alt": "Dennis Ross and a companion standing beside the ocean."
+      }
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "documentWidth": 1440,
+      "image": {
+        "width": 790,
+        "src": "/Dennis-ross/preview/media/dennis-ross-portrait-light-jacket.webp",
+        "alt": "Dr. Dennis Ross, author and nephrologist"
+      }
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "documentWidth": 1440,
+      "image": {
+        "width": 584,
+        "src": "/Dennis-ross/preview/media/dennis-ross-by-the-sea.webp",
+        "alt": "Dennis Ross and a companion standing beside the ocean."
+      }
+    }
+  ],
+  "checks": [
+    "PASS: mobile navigation and client-side author gallery",
+    "PASS: edition control, retailer URL presence, wishlist persistence, cover/Escape",
+    "PASS: ZIP trailer playback and sample reader navigation/page turn"
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "failedResponses": [],
+  "accessibility": [
+    {
+      "route": "/",
+      "violations": []
+    },
+    {
+      "route": "/about/",
+      "violations": []
+    }
+  ],
+  "browser": "158.0.8127.91",
+  "playback": {
+    "duration": 90.304,
+    "width": 3840,
+    "currentTime": 0.399031
+  }
+}

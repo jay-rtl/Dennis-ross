@@ -1,7 +1,12 @@
 Updated website supplied by the owner
 
-The site-export/ directory is the approved updated website imported from
-public_html (4).zip on 2026-12-04. It contains the exact extracted files,
+Photo follow-up: site-export/ now also includes the two user-supplied author
+photographs. See author-photo-update.txt and static-export-current-manifest.json
+for the current version. The archive manifest and audit below record the original
+unmodified import at commit 3e887cb, before the photo additions.
+
+The site-export/ directory was imported from public_html (4).zip on 2026-12-04.
+The initial commit contains the exact extracted files,
 including compiled Next.js pages, navigation payloads, assets, the trailer,
 and the PDF reader. This is the version reviewed in the local preview.
 

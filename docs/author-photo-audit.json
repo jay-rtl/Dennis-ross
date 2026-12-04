@@ -1,0 +1,150 @@
+{
+  "environment": "Windows; local static export; headless Google Chrome",
+  "layouts": [
+    {
+      "route": "/",
+      "width": 320,
+      "viewport": 320,
+      "document": 320,
+      "portrait": {
+        "src": "/media/dennis-ross-portrait-light-jacket.webp",
+        "naturalWidth": 790,
+        "alt": "Dr. Dennis Ross, author and nephrologist",
+        "renderedWidth": 232.59375
+      },
+      "title": "Discover the World of Dennis Ross",
+      "canonical": "https://dennisrosspublications.com/"
+    },
+    {
+      "route": "/about/",
+      "width": 320,
+      "viewport": 320,
+      "document": 320,
+      "portrait": {
+        "src": "/media/dennis-ross-portrait-light-jacket.webp",
+        "naturalWidth": 790,
+        "alt": "Dr. Dennis Ross, author and nephrologist",
+        "renderedWidth": 274
+      },
+      "title": "Meet Dennis Ross | Dennis Ross Books",
+      "canonical": "https://dennisrosspublications.com/about/"
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "viewport": 390,
+      "document": 390,
+      "portrait": {
+        "src": "/media/dennis-ross-portrait-light-jacket.webp",
+        "naturalWidth": 790,
+        "alt": "Dr. Dennis Ross, author and nephrologist",
+        "renderedWidth": 292.09375
+      },
+      "title": "Discover the World of Dennis Ross",
+      "canonical": "https://dennisrosspublications.com/"
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "viewport": 390,
+      "document": 390,
+      "portrait": {
+        "src": "/media/dennis-ross-portrait-light-jacket.webp",
+        "naturalWidth": 790,
+        "alt": "Dr. Dennis Ross, author and nephrologist",
+        "renderedWidth": 344
+      },
+      "title": "Meet Dennis Ross | Dennis Ross Books",
+      "canonical": "https://dennisrosspublications.com/about/"
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "viewport": 768,
+      "document": 768,
+      "portrait": {
+        "src": "/media/dennis-ross-portrait-light-jacket.webp",
+        "naturalWidth": 790,
+        "alt": "Dr. Dennis Ross, author and nephrologist",
+        "renderedWidth": 259.90625
+      },
+      "title": "Discover the World of Dennis Ross",
+      "canonical": "https://dennisrosspublications.com/"
+    },
+    {
+      "route": "/about/",
+      "width": 768,
+      "viewport": 768,
+      "document": 768,
+      "portrait": {
+        "src": "/media/dennis-ross-portrait-light-jacket.webp",
+        "naturalWidth": 790,
+        "alt": "Dr. Dennis Ross, author and nephrologist",
+        "renderedWidth": 285.859375
+      },
+      "title": "Meet Dennis Ross | Dennis Ross Books",
+      "canonical": "https://dennisrosspublications.com/about/"
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440,
+      "portrait": {
+        "src": "/media/dennis-ross-portrait-light-jacket.webp",
+        "naturalWidth": 790,
+        "alt": "Dr. Dennis Ross, author and nephrologist",
+        "renderedWidth": 431.578125
+      },
+      "title": "Discover the World of Dennis Ross",
+      "canonical": "https://dennisrosspublications.com/"
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440,
+      "portrait": {
+        "src": "/media/dennis-ross-portrait-light-jacket.webp",
+        "naturalWidth": 790,
+        "alt": "Dr. Dennis Ross, author and nephrologist",
+        "renderedWidth": 443.8125
+      },
+      "title": "Meet Dennis Ross | Dennis Ross Books",
+      "canonical": "https://dennisrosspublications.com/about/"
+    }
+  ],
+  "accessibility": [
+    {
+      "route": "/",
+      "violations": []
+    },
+    {
+      "route": "/about/",
+      "violations": []
+    }
+  ],
+  "navigation": [
+    {
+      "iteration": 1,
+      "result": "PASS: gallery survives client-side navigation and hydration"
+    },
+    {
+      "iteration": 2,
+      "result": "PASS: gallery survives client-side navigation and hydration"
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "failedResponses": [],
+  "manifestFilesVerified": 147,
+  "browser": "158.0.8127.91",
+  "keyboard": {
+    "label": "Skip to content",
+    "outline": "solid"
+  },
+  "reducedMotion": {
+    "beachVisible": true
+  },
+  "noJavaScript": "PASS: photograph and caption render without JavaScript"
+}

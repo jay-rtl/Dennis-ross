@@ -1,0 +1,141 @@
+Author photographs - local review delivery, 2026-12-04
+
+Follow-up on 2026-12-05: the photos are now included in the separate GitHub Pages
+preview at https://jay-rtl.github.io/Dennis-ross/preview/. Next.js was upgraded
+to 16.4.5 and compatible audit fixes were applied; the final full npm audit
+reports zero known vulnerabilities. See github-preview-publish.txt for the
+current publication audit. The remainder of this file is the original local
+delivery record, including its then-outstanding dependency findings.
+
+1. Implemented
+
+Added the two user-supplied photographs to the current ZIP-based website.
+The close-up portrait replaces the previous portrait on the home and author
+pages. A new section after the author biography presents the beach photo.
+The accompanying person's relationship is not assumed in the caption or alt text.
+
+New assets in both public/media/ and site-export/media/:
+dennis-ross-portrait-light-jacket.webp: 790 x 837, 55,432 bytes.
+dennis-ross-by-the-sea.webp: 584 x 390, 28,324 bytes.
+Both retain the supplied dimensions, with no generated content or retouching.
+Original combined PNG size: 1,428,883 bytes; WebP total: 83,756 bytes.
+
+Updated content/site.json, src/app/about/page.tsx, and the new reusable
+src/components/author-photograph.tsx. The ZIP-based site-export/ remains the
+preview version. Its HTML, hydration data, and client-navigation payloads
+receive matching updates; the other imported content and assets are retained.
+No new runtime dependency or client script was added.
+
+The original immutable archive manifest records the import before these edits.
+static-export-current-manifest.json records all 147 current export files.
+author-photo-audit.json records the browser evidence for this change.
+The preview at http://127.0.0.1:4173/ serves the changed local version.
+These changes have not been committed, pushed, or deployed in this delivery.
+
+2. Design review
+
+Retained the existing navy/ivory/gold literary identity, typography, and page
+structure. The warmer portrait uses the existing portrait treatment. The beach
+photo appears beside a short editorial heading on desktop and below it on
+narrow phones, with its full aspect ratio preserved. The photo never renders
+wider than its 584-pixel source. No new animation is used.
+Screenshots inspected at 320, 390, 768, and 1440 pixels across the home/author
+page examples. The photo section remains visible without JavaScript and under
+the reduced-motion preference.
+
+3. Audit matrix
+
+Functionality - changed flows: PASS. HTTP 200 on both changed routes, photos
+decode successfully, and the beach section appears exactly once after direct
+load and repeated client navigation. No browser page/console errors or failed
+HTTP responses in the scoped run. External purchases/forms: NOT TESTED.
+
+SEO - changed pages: PASS. Page titles and canonical URLs retained; new section
+uses a heading, descriptive image alternative text, and a figure/caption.
+Post-deployment indexability and full structured-data validation: NOT TESTED.
+
+Responsive/Visual - changed content: PASS. Checked home/author pages at 320,
+390, 768, and 1440 pixels. No horizontal overflow. Portraits load; beach image
+keeps its ratio and does not upscale above source width. Desktop/mobile/tablet
+screenshots visually inspected. Other browsers and real devices: NOT TESTED.
+
+Accessibility - home/author scope: PASS. Axe WCAG 2 A/AA, 2.1 AA, and 2.2 AA
+tagged checks report zero violations on those pages. Skip-link keyboard focus
+and visible outline checked; reduced-motion and no-JavaScript photo rendering
+checked. This is not full WCAG conformance verification.
+Accessibility - known existing book-page contrast: FAIL. The five low-contrast
+elements identified in the previous ZIP audit have not been changed here.
+
+Security/Privacy - dependency audit: FAIL. npm audit --omit=dev reports one
+moderately vulnerable production dependency, Next.js 16.4.1, with multiple
+advisories and a fix available. The first production build stopped after
+compilation to show the Next.js security reminder. An identical retry completed
+while retaining the warning. Upgrade Next.js and validate the application before
+deploying the retained server application. Dependencies were not changed as part
+of adding photographs. This audit does not establish exploitability of each
+advisory in the static export.
+Security/Privacy - photo processing: PASS. Images are self-hosted; no additional
+tracker, service, upload integration, or data collection was introduced. WebP
+output strips input metadata. Broader security and legal review: NOT TESTED.
+
+Performance - image handling: PASS. Combined images reduced from 1,428,883 to
+83,756 bytes; beach image uses explicit dimensions, fluid sizing, and lazy
+loading. No new JavaScript animation or library. Core Web Vitals and Lighthouse:
+NOT TESTED. The existing 95 MB trailer remains a performance concern.
+
+Code/Regression - changed code: PASS. TypeScript, focused ESLint, final Prettier,
+and whitespace checks passed. Production build completed on retry, with the
+security warning documented above. All 147 current export file hashes verified.
+Runtime static navigation and hydration checked; no-JavaScript image rendering
+passed. The Next.js source build was checked separately, and is not represented
+as a reproducible build of the entire imported ZIP version.
+
+4. Tests run
+
+Environment: Windows, Node v24.18.0, installed headless Google Chrome
+158.0.8127.91, local static server at 127.0.0.1:4173.
+
+npm run typecheck
+Result: exit 0.
+
+node node_modules/eslint/bin/eslint.js src/components/author-photograph.tsx src/app/about/page.tsx
+Result: exit 0.
+
+node node_modules/prettier/bin/prettier.cjs --check src/components/author-photograph.tsx src/app/about/page.tsx
+Result: final exit 0 after formatting the touched source files.
+
+npm run build
+Result: first run exit 1 due to the Next.js security reminder after successful
+compilation/static page generation; identical retry exit 0 with warning.
+
+node .preview/check-author-photos.cjs
+Result: exit 0. Playwright checks eight route/viewport combinations, direct and
+client navigation, both photo decodes, two axe scans, keyboard skip focus,
+reduced motion, no-JavaScript fallback, runtime errors, and 147 file hashes.
+The screenshot run was repeated with extra time for existing reveal animations.
+
+node .preview/audit-author-photo-dependencies.cjs
+Runs npm audit --omit=dev --json. The audit returned exit 1 and reported one
+moderate dependency finding, seven advisory entries for Next.js, fix available.
+The wrapper stores the raw report under .preview/author-photo-dependencies.json.
+
+git diff --check -- README.md content/site.json src docs/static-export-version.txt
+Result: exit 0. Original generated snapshot whitespace is retained.
+
+5. Outstanding items
+
+Existing Next.js dependency advisories need a scoped upgrade and verification.
+The prior book-page contrast findings and large trailer remain unresolved.
+The rest of the imported ZIP still lacks reconciled editable source.
+Safari/Firefox, real devices, external checkout, complete security/privacy
+review, and production performance were not tested in this image-only change.
+
+6. Launch readiness
+
+READY FOR REVIEW for the local photo update. This is not a launch approval;
+dependency findings and prior launch caveats remain documented.
+
+7. Next action
+
+Review the home and author pages in the running local preview. Resolve the
+existing security/deployment concerns before production publication.

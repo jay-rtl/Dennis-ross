@@ -1,0 +1,79 @@
+[
+  {
+    "route": "/",
+    "sameText": true,
+    "sameHeadings": true,
+    "sameButtons": true,
+    "linksMatchIgnoringTrailingSlashesAndDeploymentOrigin": true
+  },
+  {
+    "route": "/about/",
+    "sameText": true,
+    "sameHeadings": true,
+    "sameButtons": true,
+    "linksMatchIgnoringTrailingSlashesAndDeploymentOrigin": true
+  },
+  {
+    "route": "/books/",
+    "sameText": true,
+    "sameHeadings": true,
+    "sameButtons": true,
+    "linksMatchIgnoringTrailingSlashesAndDeploymentOrigin": true
+  },
+  {
+    "route": "/books/the-lethal-elixir/",
+    "sameText": true,
+    "sameHeadings": true,
+    "sameButtons": true,
+    "linksMatchIgnoringTrailingSlashesAndDeploymentOrigin": true
+  },
+  {
+    "route": "/reviews/",
+    "sameText": true,
+    "sameHeadings": true,
+    "sameButtons": true,
+    "linksMatchIgnoringTrailingSlashesAndDeploymentOrigin": true
+  },
+  {
+    "route": "/contact/",
+    "sameText": true,
+    "sameHeadings": true,
+    "sameButtons": true,
+    "linksMatchIgnoringTrailingSlashesAndDeploymentOrigin": true
+  },
+  {
+    "route": "/news/",
+    "sameText": true,
+    "sameHeadings": true,
+    "sameButtons": true,
+    "linksMatchIgnoringTrailingSlashesAndDeploymentOrigin": true
+  },
+  {
+    "route": "/news/the-history-of-dialysis/",
+    "sameText": true,
+    "sameHeadings": true,
+    "sameButtons": true,
+    "linksMatchIgnoringTrailingSlashesAndDeploymentOrigin": true
+  },
+  {
+    "route": "/privacy/",
+    "sameText": true,
+    "sameHeadings": true,
+    "sameButtons": true,
+    "linksMatchIgnoringTrailingSlashesAndDeploymentOrigin": true
+  },
+  {
+    "route": "/terms/",
+    "sameText": true,
+    "sameHeadings": true,
+    "sameButtons": true,
+    "linksMatchIgnoringTrailingSlashesAndDeploymentOrigin": true
+  },
+  {
+    "route": "/accessibility/",
+    "sameText": true,
+    "sameHeadings": true,
+    "sameButtons": true,
+    "linksMatchIgnoringTrailingSlashesAndDeploymentOrigin": true
+  }
+]

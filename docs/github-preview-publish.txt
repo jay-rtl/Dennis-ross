@@ -1,0 +1,143 @@
+GitHub Pages review preview - 2026-12-05
+
+Live URL: https://jay-rtl.github.io/Dennis-ross/preview/
+Author page: https://jay-rtl.github.io/Dennis-ross/preview/about/
+Deployment commit: f1ca9079a4910f4be03e76f11483381762fc2e02 on gh-pages.
+GitHub Pages run: https://github.com/jay-rtl/Dennis-ross/actions/runs/47396274557
+Build, deploy, and report-build-status jobs all completed successfully.
+
+1. Implemented
+
+Published a separate preview/ directory on the existing gh-pages branch.
+All pre-existing Pages files outside preview/ were verified unchanged against
+c68f17f. main remains at 7f77c356b6255c902d698b623d08cdbb3f20d956.
+The Hostinger domain, DNS, and main-branch publishing workflow were not changed.
+
+The preview includes the user-supplied close-up portrait, beach photograph,
+updated ZIP trailer and still, and ZIP sample reader/PDF. The original ZIP-based
+snapshot remains in site-export/. The retained Next.js source was compared with
+that reviewed version on 11 public pages: text, headings, and button labels match;
+links match after deployment-origin and trailing-slash normalization. See
+github-preview-source-comparison.json. This is a new framework build, not a
+claim that its generated files are byte-identical to the original ZIP.
+
+scripts/build-pages.mjs now supports --preview. It builds separately into
+.pages-build/preview/out with basePath /Dennis-ross/preview, noindex/nofollow
+metadata, an empty sitemap, and a disallowing preview robots file. The sample
+reader also receives noindex and the correct favicon path. No backend API,
+payment processor, or CMS login is deployed in this static preview.
+
+Next.js was updated to 16.4.5. Compatible development-tool dependency fixes
+were applied with npm audit fix. Final npm audit, including development
+dependencies, returned zero known vulnerabilities. This is a dependency scan,
+not a guarantee of security. See github-preview-dependency-audit.json.
+
+2. Design review
+
+Retained the reviewed navy/ivory/gold editorial design and both new author
+photographs. The source was checked against the reviewed ZIP content before
+building for the GitHub project path. Mobile, tablet, and desktop layouts were
+rendered at 390, 768, and 1440 pixels. Local screenshots of the portrait and
+beach section were visually inspected; corresponding live screenshots were
+captured after publication. No layout overflow was observed in the checked
+home/author layouts. No new visual effects or interaction dependencies added.
+
+3. Audit matrix
+
+Functionality - preview flows: PASS. All 11 public routes return HTTP 200 at
+the actual GitHub URL. Live checks passed for mobile menu/client navigation,
+author-gallery hydration, hardback edition selection, retailer URL presence,
+wishlist persistence, cover overlay/Escape, 4K ZIP trailer playback, and PDF
+reader page turn. No JavaScript/console errors or failed HTTP responses in
+the final local or live runs. Real retailer transactions: NOT TESTED.
+
+SEO - preview configuration: PASS. All 11 routes have titles, headings, matching
+preview canonicals, and noindex/nofollow. The separate preview sitemap is empty;
+the sample reader is also noindex. Existing Pages content was not modified.
+Post-crawl search-engine behavior and full schema validation: NOT TESTED.
+
+Responsive/Visual - checked pages: PASS. Home and author pages rendered at
+390/768/1440 pixels locally and on the live preview. Both provided images
+decoded with the expected intrinsic dimensions and correct project-path URLs.
+No horizontal overflow in those six live route/viewport combinations.
+Safari, Firefox, and physical devices: NOT TESTED.
+
+Accessibility - home/author scope: PASS. Live and local axe WCAG 2 A/AA,
+2.1 AA, and 2.2 AA tagged checks found zero violations on those two routes.
+Cover-dialog Escape and reduced-motion page rendering were checked.
+Accessibility - existing book-page contrast: FAIL. The prior snapshot audit
+identified five low-contrast elements; those styles remain outside this task.
+Full screen-reader review and complete WCAG conformance: NOT TESTED.
+
+Security/Privacy - dependencies and deployment scope: PASS. Next.js 16.4.5,
+final npm audit exit 0 with zero reported vulnerabilities including dev tools;
+HTTPS preview; static output excludes server APIs. No new tracking or forms.
+The preview is public and noindex is not access control. Comprehensive security,
+merchant flows, and jurisdiction-specific legal review: NOT TESTED.
+
+Performance - asset handling: PASS. The supplied author images total 83,756
+bytes as WebP. No new animation library. The user-supplied trailer is retained
+at 95,265,881 bytes and remains a performance concern; GitHub accepted it with
+a large-file warning. Core Web Vitals/Lighthouse: NOT TESTED; no scores claimed.
+
+Code/Regression - relevant checks: PASS. Patched Next.js static preview build,
+TypeScript, focused ESLint, full npm audit, source/ZIP content comparison,
+local and actual-host Playwright checks, noindex checks, and Pages deployment
+jobs passed. Only preview/ was changed on the hosting branch. Wider provider
+regressions and server-deployment behavior: NOT TESTED.
+
+4. Tests run
+
+Environment: Windows, Node v24.18.0, Next.js 16.4.5, headless installed Google
+Chrome 158.0.8127.91. Browser checks ran first against the exact local project
+path on port 4176, then against https://jay-rtl.github.io/Dennis-ross/preview/.
+
+npm run build:pages -- --preview
+Final result: exit 0; exported 20 routes; 162 generated preview files staged.
+An initial build on Next.js 16.4.1 stopped on a security reminder; the patched
+version builds without that finding.
+
+npm run typecheck
+Result: exit 0.
+
+node node_modules/eslint/bin/eslint.js src/components/author-photograph.tsx src/app/about/page.tsx
+Result: exit 0.
+
+npm audit
+Result: exit 0, zero reported vulnerabilities after compatible fixes.
+
+node .preview/compare-preview-source.cjs
+Result: 11 pages compared; public content and controls match the ZIP version.
+Comparison summary normalizes only deployment-origin/trailing-slash differences.
+
+node .preview/check-github-preview.cjs
+Result: final local exit 0. An earlier missing favicon in the standalone sample
+reader was corrected, then the checks passed.
+
+PowerShell: $env:PREVIEW_URL = 'https://jay-rtl.github.io/Dennis-ross/preview'; node .preview/check-github-preview.cjs
+Result: exit 0 against the live preview. See github-preview-live-audit.json.
+
+git -C .preview/github-pages-publish diff --exit-code c68f17f HEAD -- . :!preview
+Result: exit 0; existing Pages files are unchanged.
+
+GitHub Actions run 47396274557
+Result: build, deploy, and report-build-status completed successfully.
+
+5. Outstanding items
+
+Existing book-page contrast findings, large 4K trailer, and missing back-cover
+assets remain. No external purchase was executed. Full performance, legal,
+cross-browser/real-device, and screen-reader checks remain outside this preview
+delivery. The older root GitHub Pages website and main branch were preserved;
+their prior framework build was not upgraded by publishing this separate preview.
+
+6. Launch readiness
+
+READY FOR REVIEW. The requested public preview is live and verified. This
+is not approval to replace the production domain or claim full accessibility,
+security, privacy compliance, or performance conformance.
+
+7. Next action
+
+Review the live preview and its author page before deciding on production
+publication or merging changes to main.
