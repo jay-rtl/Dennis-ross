@@ -1,7 +1,7 @@
 {
     "siteUrl":  "https://dennisrosspublications.com",
-    "sourceCommit":  "c77d7ffe56dc37f75cf2073e09ec13018158b2dd",
-    "sha256":  "2e1590d676754b5fce6e2a97a2f9b9240da288b4569babc0645e33d19484c35d",
-    "bytes":  63446045,
+    "sourceCommit":  "2fe13cd784e06a395c1272b7d92e33155a74e3a6",
+    "sha256":  "bd5bd5838c4e445f610b25d98839ee84dc8f2b5e4f6bb47b6c097fd27cb76cdf",
+    "bytes":  63446326,
     "packagePath":  "downloads/dennisross-hostinger-ready.zip"
 }
