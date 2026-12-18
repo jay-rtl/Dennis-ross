@@ -165,4 +165,8 @@ function flattenSegments(directory) {
 }
 flattenSegments(output);
 writeFileSync(path.join(output, '.nojekyll'), '');
+if (isHostinger) {
+  mkdirSync(path.join(output, 'media'), { recursive: true });
+  writeFileSync(path.join(output, 'media', '.htaccess'), 'AddType text/vtt .vtt\n');
+}
 console.log(`Static output: ${output}\nPublic URL: ${siteUrl}/`);
