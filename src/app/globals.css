@@ -2935,6 +2935,55 @@ html[data-intro] body {
 .home-trailer-foot a{display:inline-flex;align-items:center;gap:8px;color:#efebe3;text-decoration:none;letter-spacing:.03em}
 @media(max-width:720px){.home-trailer-top{display:block}.home-trailer-link{margin-top:25px}.home-trailer-foot{line-height:1.6}}
 
+/* The author portrait opens into a film; the stage keeps its dimensions. */
+.author-film { margin-top: clamp(20px, 3vw, 40px); }
+.author-film-stage { position: relative; isolation: isolate; aspect-ratio: 16 / 9; overflow: hidden; background: var(--navy); border: 1px solid var(--line); }
+.author-film-cover { position: absolute; inset: 0; display: grid; grid-template-columns: 45% 55%; background: #e8e3d8; }
+.author-film-portrait { position: relative; min-width: 0; }
+.author-film-portrait img { object-fit: cover; object-position: 50% 25%; }
+.author-film-cover-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(14px, 2vw, 30px); gap: 12px; }
+.author-film-cover-copy .eyebrow { color: var(--gold-dark); font-size: clamp(.625rem, 1vw, .875rem); }
+.author-film-cover-copy h3 { font-size: clamp(1.6rem, 3.7vw, 3.55rem); line-height: 1.03; }
+.author-film-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: var(--navy); z-index: 1; transform: translate3d(-101%, 0, 0); visibility: hidden; pointer-events: none; }
+.author-film-stage.is-playing .author-film-video { transform: translate3d(0, 0, 0); visibility: visible; pointer-events: auto; transition: transform 900ms var(--ease); }
+.author-film-caption { padding-block: 16px; border-bottom: 1px solid var(--line); }
+.author-film-caption p { font-size: .6875rem; letter-spacing: .1em; color: var(--muted); }
+.author-film-caption p span { margin-inline: 12px; color: var(--gold-dark); }
+.author-film-play-note { font-size: .875rem; padding-top: 12px; }
+.author-biography { grid-template-columns: 49fr 51fr; padding-top: var(--space); padding-bottom: var(--space); align-items: start; gap: clamp(32px, 7vw, 100px); }
+.author-biography-heading > .eyebrow { display: block; margin-bottom: 24px; }
+.author-biography-heading h2 { font-size: clamp(2.6rem, 5vw, 4.5rem); }
+.author-biography .prose > p:first-child { margin-top: 0; }
+.cinematic-library { padding-bottom: var(--space); }
+.cinematic-feature { padding-block: var(--space); border-bottom: 1px solid var(--line); scroll-margin-top: calc(var(--header-height) + 24px); }
+.cinematic-feature-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 32px; }
+.cinematic-feature-heading h2 { font-size: clamp(2.5rem, 5.4vw, 5.5rem); margin-top: 18px; }
+.cinematic-feature-heading p { margin-top: 18px; font-size: 1rem; }
+.cinematic-feature-heading > a { flex-shrink: 0; min-height: 44px; }
+.cinematic-player { aspect-ratio: 16 / 9; background: var(--navy); border: 1px solid var(--line); }
+.cinematic-player video { display: block; width: 100%; height: 100%; object-fit: contain; }
+.navigation { gap: clamp(14px, 1.6vw, 24px); }
+.navigation > a { white-space: nowrap; }
+@media (max-width: 700px) {
+  .author-biography { grid-template-columns: 1fr; }
+  .author-film { width: 110%; margin-inline: -5%; }
+  .cinematic-feature-heading { display: block; }
+  .cinematic-feature-heading > a { margin-top: 16px; }
+}
+@media (max-width: 1280px) {
+  .navigation { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--navy); color: var(--paper); padding: 24px var(--gutter) 30px; border-bottom: 1px solid var(--gold); }
+  .navigation.is-open { display: flex; flex-direction: column; align-items: stretch; gap: 0; max-height: calc(100dvh - var(--header-height)); overflow-y: auto; }
+  .navigation > a { font: 700 36px var(--serif); padding: 17px 0; border-bottom: 1px solid #ffffff30; white-space: normal; }
+  .navigation > a::after { background: var(--gold); }
+  .navigation > .mobile-contact { display: flex !important; font: .875rem var(--sans); padding-block: 22px; margin-top: 12px; }
+  .header-contact { display: none; }
+  .menu-button { display: flex; align-items: center; justify-content: center; }
+  .header-actions { margin-left: auto; gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .author-film-video, .author-film-stage.is-playing .author-film-video { transition: none; }
+}
+
 /* Intro must remain legible even if client-side animation fails to hydrate. */
 @keyframes intro-static-fallback {
   from { opacity: 0; transform: translateY(16px); }

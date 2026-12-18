@@ -62,8 +62,11 @@ def main():
         raise SystemExit("Missing exported homepage or _next assets; ZIP not created.")
     needed = [
         "reviews/index.html",
+        "cinematic-trailers/index.html",
         "books/the-lethal-elixir/index.html",
         "media/the-lethal-elixir-trailer.mp4",
+        "media/the-perfect-match-trailer.mp4",
+        "media/dennis-ross-introduction.mp4",
         "sample/the-lethal-elixir/index.html",
         "sample/the-lethal-elixir/the-lethal-elixir-sample.pdf",
     ]
@@ -103,13 +106,15 @@ def main():
             raise SystemExit("ZIP validation failed: required files missing.")
         book = check.read("books/the-lethal-elixir/index.html")
         homepage = check.read("index.html")
-        for page, source in (
-            (homepage, b"media/the-lethal-elixir-trailer.mp4"),
-            (book, b"../../media/the-lethal-elixir-trailer.mp4"),
-        ):
-            assert re.search(rb'<video\b[^>]*\bcontrols(?:=""|\s|>)', page)
-            assert b'src="' + source + b'"' in page
-            assert b'trailer-coming-soon' not in page
+        assert b'<video' not in homepage
+        assert re.search(rb'<video\b[^>]*\bcontrols(?:=""|\s|>)', book)
+        assert b'src="../../media/the-lethal-elixir-trailer.mp4"' in book
+        trailers = check.read('cinematic-trailers/index.html')
+        assert b'the-lethal-elixir-trailer.mp4' in trailers
+        assert b'the-perfect-match-trailer.mp4' in trailers
+        about = check.read('about/index.html')
+        assert b'dennis-author-film' in about
+        assert b'Explore the collection.' not in about
         assert b'id="dr-edition-fallback"' in book
         assert b'/brand/logo.webp' in homepage
     print(f"Hostinger ZIP created: {DEST} ({count} files, {bytes_written:,} uncompressed bytes)")

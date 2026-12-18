@@ -1,13 +1,8 @@
-import {
-  PageHeading,
-  Portrait,
-  ButtonLink,
-  FeaturedBooks,
-  InquiryLink,
-} from '@/components/editorial';
+import { PageHeading, ButtonLink, InquiryLink } from '@/components/editorial';
 import { site, aboutReady } from '@/lib/content';
 import { seo, breadcrumbs, JsonLd } from '@/lib/seo';
 import { AuthorPhotograph } from '@/components/author-photograph';
+import { AuthorFilm } from '@/components/author-film';
 export const metadata = seo(
   'Meet Dennis Ross',
   'Meet Dr. Dennis Ross, a physician, entrepreneur, arts leader, philanthropist, and author of The Perfect Match and The Lethal Elixir.',
@@ -22,15 +17,20 @@ export default function About() {
         title="Behind every page, a perspective."
         description="Physician, Entrepreneur, Arts Leader, and Philanthropist."
       />
-      <section className="container about-layout">
-        <Portrait src={site.portrait} large />
-        <div className="prose">
+      <section
+        className="container about-layout author-biography"
+        aria-labelledby="author-biography-title"
+      >
+        <div className="author-biography-heading">
           <span className="eyebrow">MEET DENNIS ROSS</span>
-          <h2>
+          <h2 id="author-biography-title">
             The person
             <br />
             <em>behind the words.</em>
           </h2>
+          <AuthorFilm portrait={site.portrait || '/media/dennis-ross-portrait-light-jacket.webp'} />
+        </div>
+        <div className="prose">
           {site.biography ? (
             site.biography
               .split('\n\n')
@@ -72,15 +72,6 @@ export default function About() {
         </div>
       </section>
       <AuthorPhotograph />
-      <section className="section container">
-        <div className="section-top">
-          <div>
-            <span className="eyebrow">BY DENNIS ROSS</span>
-            <h2>Explore the collection.</h2>
-          </div>
-        </div>
-        <FeaturedBooks />
-      </section>
       <section className="container media-strip">
         <div>
           <span className="eyebrow">A CONVERSATION STARTS HERE</span>

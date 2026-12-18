@@ -68,30 +68,6 @@ export default function Home() {
           <FeaturedBooks />
         </div>
       </section>
-      <section className="home-trailer-section" aria-labelledby="home-trailer-title">
-        <div className="container">
-          <div className="home-trailer-top" data-reveal>
-            <div>
-              <span className="eyebrow">FEATURED BOOK TRAILER</span>
-              <h2 id="home-trailer-title">A story of suspense.<br /><em>Now in motion.</em></h2>
-              <p>Watch the official trailer for <cite>The Lethal Elixir</cite>, a medical thriller by Dennis Ross.</p>
-            </div>
-            <Link className="home-trailer-link" href="/books/the-lethal-elixir/#purchase">
-              Explore the book <ArrowUpRight size={18} aria-hidden="true" />
-            </Link>
-          </div>
-          <div className="home-trailer-video-wrap" data-reveal>
-            <video controls preload="metadata" playsInline aria-label="The Lethal Elixir official book trailer">
-              <source src="media/the-lethal-elixir-trailer.mp4" type="video/mp4" />
-              <a href="media/the-lethal-elixir-trailer.mp4">Download the trailer</a>
-            </video>
-          </div>
-          <div className="home-trailer-foot">
-            <span>THE LETHAL ELIXIR &nbsp; / &nbsp; OFFICIAL BOOK TRAILER</span>
-            <Link href="/books/the-lethal-elixir/#watch-trailer">Watch on the book page <ArrowRight size={15} aria-hidden="true" /></Link>
-          </div>
-        </div>
-      </section>
       <section id="discover" className="section container discovery-section">
         <div className="section-top" data-reveal>
           <div>
@@ -277,16 +253,24 @@ export default function Home() {
         <div className="section-top" data-reveal>
           <div>
             <span className="eyebrow">THE LETHAL ELIXIR / READER REVIEWS</span>
-            <h2 id="reader-reviews-title">What readers <em>are saying.</em></h2>
+            <h2 id="reader-reviews-title">
+              What readers <em>are saying.</em>
+            </h2>
           </div>
-          <Link href="/reviews" className="text-link">View all reviews <ArrowUpRight size={17} /></Link>
+          <Link href="/reviews" className="text-link">
+            View all reviews <ArrowUpRight size={17} />
+          </Link>
         </div>
         <div className="review-preview-grid">
           {readerReviews.slice(0, 5).map((review, index) => (
             <article className="review-preview-item" key={review.id} data-reveal>
-              <span className="review-index">{String(index + 1).padStart(2, '0')} / READER REVIEW</span>
+              <span className="review-index">
+                {String(index + 1).padStart(2, '0')} / READER REVIEW
+              </span>
               <blockquote className="review-teaser">“{reviewPreview(review.full)}”</blockquote>
-              <Link className="text-link" href={`/reviews#${review.id}`}>See more <ArrowUpRight size={16}/></Link>
+              <Link className="text-link" href={`/reviews#${review.id}`}>
+                See more <ArrowUpRight size={16} />
+              </Link>
             </article>
           ))}
         </div>

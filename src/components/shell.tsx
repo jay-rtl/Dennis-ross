@@ -10,6 +10,7 @@ const links = [
   ['/', 'Home'],
   ['/books', 'The Books'],
   ['/about', 'The Author'],
+  ['/cinematic-trailers', 'Cinematic Trailers'],
   ['/news', 'Journal'],
   ['/reviews', 'Reviews And Testimonial'],
 ];
@@ -130,6 +131,7 @@ export function Footer({
           <h2>Explore</h2>
           <Link href="/books">The books</Link>
           <Link href="/about">Meet Dennis Ross</Link>
+          <Link href="/cinematic-trailers">Cinematic trailers</Link>
           <Link href="/news">The journal</Link>
           <Link href="/reviews">Reader reviews</Link>
         </div>
@@ -143,7 +145,12 @@ export function Footer({
             .filter((s) => /^https:\/\//.test(s.url))
             .map((s) => (
               <a key={s.url} href={s.url} rel="me noopener noreferrer" target="_blank">
-                {s.label.toLowerCase() === "facebook" ? <Facebook size={17} aria-hidden="true" /> : <ArrowUpRight size={12} aria-hidden="true" />} {s.label}
+                {s.label.toLowerCase() === 'facebook' ? (
+                  <Facebook size={17} aria-hidden="true" />
+                ) : (
+                  <ArrowUpRight size={12} aria-hidden="true" />
+                )}{' '}
+                {s.label}
               </a>
             ))}
         </div>
