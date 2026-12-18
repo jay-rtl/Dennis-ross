@@ -1,0 +1,146 @@
+{
+  "phase": "before",
+  "bases": [
+    "https://jay-rtl.github.io/Dennis-ross/preview",
+    "https://dennisrosspublications.com"
+  ],
+  "pages": [
+    {
+      "route": "/",
+      "githubStatus": 200,
+      "hostingerStatus": 403,
+      "sameText": false,
+      "sameHeadings": true,
+      "sameLinks": true,
+      "sameButtons": true,
+      "sameImages": false,
+      "githubPortrait": "/Dennis-ross/preview/media/dennis-ross-portrait-light-jacket.webp",
+      "hostingerPortrait": "/media/dennis-ross-portrait.webp",
+      "githubBeachPhoto": false,
+      "hostingerBeachPhoto": false
+    },
+    {
+      "route": "/about/",
+      "githubStatus": 200,
+      "hostingerStatus": 200,
+      "sameText": false,
+      "sameHeadings": false,
+      "sameLinks": true,
+      "sameButtons": true,
+      "sameImages": false,
+      "githubPortrait": "/Dennis-ross/preview/media/dennis-ross-portrait-light-jacket.webp",
+      "hostingerPortrait": "/media/dennis-ross-portrait.webp",
+      "githubBeachPhoto": true,
+      "hostingerBeachPhoto": false
+    },
+    {
+      "route": "/books/",
+      "githubStatus": 200,
+      "hostingerStatus": 200,
+      "sameText": true,
+      "sameHeadings": true,
+      "sameLinks": true,
+      "sameButtons": true,
+      "sameImages": true,
+      "githubBeachPhoto": false,
+      "hostingerBeachPhoto": false
+    },
+    {
+      "route": "/books/the-lethal-elixir/",
+      "githubStatus": 200,
+      "hostingerStatus": 200,
+      "sameText": true,
+      "sameHeadings": true,
+      "sameLinks": true,
+      "sameButtons": true,
+      "sameImages": true,
+      "githubBeachPhoto": false,
+      "hostingerBeachPhoto": false
+    },
+    {
+      "route": "/reviews/",
+      "githubStatus": 200,
+      "hostingerStatus": 200,
+      "sameText": true,
+      "sameHeadings": true,
+      "sameLinks": true,
+      "sameButtons": true,
+      "sameImages": true,
+      "githubBeachPhoto": false,
+      "hostingerBeachPhoto": false
+    },
+    {
+      "route": "/contact/",
+      "githubStatus": 200,
+      "hostingerStatus": 200,
+      "sameText": true,
+      "sameHeadings": true,
+      "sameLinks": true,
+      "sameButtons": true,
+      "sameImages": true,
+      "githubBeachPhoto": false,
+      "hostingerBeachPhoto": false
+    },
+    {
+      "route": "/news/",
+      "githubStatus": 200,
+      "hostingerStatus": 200,
+      "sameText": true,
+      "sameHeadings": true,
+      "sameLinks": true,
+      "sameButtons": true,
+      "sameImages": true,
+      "githubBeachPhoto": false,
+      "hostingerBeachPhoto": false
+    },
+    {
+      "route": "/news/the-history-of-dialysis/",
+      "githubStatus": 200,
+      "hostingerStatus": 200,
+      "sameText": true,
+      "sameHeadings": true,
+      "sameLinks": true,
+      "sameButtons": true,
+      "sameImages": true,
+      "githubBeachPhoto": false,
+      "hostingerBeachPhoto": false
+    },
+    {
+      "route": "/privacy/",
+      "githubStatus": 200,
+      "hostingerStatus": 200,
+      "sameText": true,
+      "sameHeadings": true,
+      "sameLinks": true,
+      "sameButtons": true,
+      "sameImages": true,
+      "githubBeachPhoto": false,
+      "hostingerBeachPhoto": false
+    },
+    {
+      "route": "/terms/",
+      "githubStatus": 200,
+      "hostingerStatus": 200,
+      "sameText": true,
+      "sameHeadings": true,
+      "sameLinks": true,
+      "sameButtons": true,
+      "sameImages": true,
+      "githubBeachPhoto": false,
+      "hostingerBeachPhoto": false
+    },
+    {
+      "route": "/accessibility/",
+      "githubStatus": 200,
+      "hostingerStatus": 200,
+      "sameText": true,
+      "sameHeadings": true,
+      "sameLinks": true,
+      "sameButtons": true,
+      "sameImages": true,
+      "githubBeachPhoto": false,
+      "hostingerBeachPhoto": false
+    }
+  ],
+  "errors": []
+}

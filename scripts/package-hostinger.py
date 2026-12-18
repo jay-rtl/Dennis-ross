@@ -4,8 +4,10 @@
 Build for the production domain so Next.js paths are compiled for the site root.
 """
 from pathlib import Path
-from subprocess import run
+from subprocess import run, check_output
 from zipfile import ZipFile, ZIP_DEFLATED
+import hashlib
+import json
 import re
 
 SOURCE = Path(".pages-build/hostinger/out")
@@ -70,6 +72,7 @@ def main():
             raise SystemExit("Expected file missing: " + name)
 
     DEST.parent.mkdir(parents=True, exist_ok=True)
+    release_files = []
     count = 0
     bytes_written = 0
     with ZipFile(DEST, "w", ZIP_DEFLATED, compresslevel=6) as archive:
@@ -77,6 +80,8 @@ def main():
             if not item.is_file():
                 continue
             rel = item.relative_to(SOURCE).as_posix()
+            if rel == 'release-manifest.json':
+                continue
             content = item.read_bytes()
             if rel == "books/the-lethal-elixir/index.html":
                 content = content.replace(b"</body>", EDITION_FALLBACK.encode("utf-8") + b"</body>")
@@ -84,8 +89,14 @@ def main():
                        "reviews/index.html"} and BASE in content:
                 raise SystemExit("Unexpected GitHub Pages path in " + rel)
             archive.writestr(rel, content)
+            release_files.append({'path': rel, 'bytes': len(content), 'sha256': hashlib.sha256(content).hexdigest()})
             count += 1
             bytes_written += len(content)
+        archive.writestr('release-manifest.json', json.dumps({
+            'siteUrl': 'https://dennisrosspublications.com',
+            'sourceCommit': check_output(['git', 'rev-parse', 'HEAD'], universal_newlines=True).strip(),
+            'files': release_files,
+        }, indent=2) + '\n')
     with ZipFile(DEST) as check:
         names = set(check.namelist())
         if not all(n in names for n in needed + ["index.html"]):

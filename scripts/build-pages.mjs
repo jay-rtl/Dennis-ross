@@ -68,8 +68,10 @@ if (isPreview) {
   writeFileSync(path.join(stage, 'src/app/robots.ts'), `export default function robots() { return { rules: { userAgent: '*', disallow: '/' } }; }\n`);
   writeFileSync(path.join(stage, 'src/app/sitemap.ts'), `export default function sitemap() { return []; }\n`);
   const sampleFile = path.join(stage, 'public/sample/the-lethal-elixir/index.html');
-  writeFileSync(sampleFile, readFileSync(sampleFile, 'utf8').replace('</head>', `<meta name="robots" content="noindex,nofollow"><link rel="icon" href="${basePath}/brand/favicon.png"></head>`));
+  writeFileSync(sampleFile, readFileSync(sampleFile, 'utf8').replace('</head>', '<meta name="robots" content="noindex,nofollow"></head>'));
 }
+const sampleReader = path.join(stage, 'public/sample/the-lethal-elixir/index.html');
+writeFileSync(sampleReader, readFileSync(sampleReader, 'utf8').replace('</head>', `<link rel="icon" href="${basePath}/brand/favicon.png"></head>`));
 
 function transform(directory) {
   for (const entry of readdirSync(directory, { withFileTypes: true })) {
