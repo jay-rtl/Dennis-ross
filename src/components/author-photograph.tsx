@@ -19,7 +19,7 @@ export function AuthorPhotograph() {
           BEYOND THE PAGE
         </span>
         <h2 id="author-photograph-title" style={{ marginTop: '1.25rem' }}>
-          A moment
+          Moments
           <br />
           <em>by the sea.</em>
         </h2>
@@ -36,6 +36,20 @@ export function AuthorPhotograph() {
         />
         <figcaption style={{ marginTop: '0.875rem', fontSize: '0.875rem', color: 'var(--muted)' }}>
           Dennis Ross by the sea.
+        </figcaption>
+      </figure>
+      <figure style={{ margin: 0, width: '100%', maxWidth: 880, gridColumn: '1 / -1', justifySelf: 'center' }}>
+        <Image
+          src="/media/dennis-ross-group-by-the-sea.webp"
+          alt="Dennis Ross standing with a group on the beach beneath a palm tree."
+          width={658}
+          height={401}
+          loading="lazy"
+          unoptimized
+          style={{ display: 'block', width: '100%', height: 'auto' }}
+        />
+        <figcaption style={{ marginTop: '0.875rem', fontSize: '0.875rem', color: 'var(--muted)' }}>
+          A group portrait by the sea.
         </figcaption>
       </figure>
     </section>
